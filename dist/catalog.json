@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-01",
+  "updated": "2026-11-19",
   "studies": [
     {
       "id": "one-year-word",
@@ -105,7 +105,8 @@
             "alt": "AWE Missions | Oceans of Grace Beach Towel — full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "Artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design."
+        "optionsNote": "Artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design.",
+        "description": "Oceans of Grace brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-fishers-of-men-beach-towel",
@@ -125,7 +126,8 @@
             "alt": "Fishers of Men beach towel — corrected full-cover portrait Printful mockup"
           }
         ],
-        "optionsNote": "Portrait artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design."
+        "optionsNote": "Portrait artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design.",
+        "description": "Fishers of Men brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-be-strong-in-the-lord-journal-teen-boys-6ae564e10f3bd",
@@ -149,7 +151,8 @@
             "alt": "AWE Missions | Be Strong in the Lord Journal (Teen Boys) — plain back cover with Printful barcode"
           }
         ],
-        "optionsNote": "150 lined pages, matte laminated hardcover. Cover features Ephesians 6:10."
+        "optionsNote": "150 lined pages, matte laminated hardcover. Cover features Ephesians 6:10.",
+        "description": "Be Strong in the Lord: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-be-still-and-know-journal-teen-girls",
@@ -173,7 +176,8 @@
             "alt": "AWE Missions | Be Still and Know Journal (Adult Women) back cover"
           }
         ],
-        "optionsNote": "Teen girls Scripture journal. Front cover features Be Still and Know with Psalm 46:10; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen girls Scripture journal. Front cover features Be Still and Know with Psalm 46:10; back cover is plain. One size, 5.75″×8″.",
+        "description": "Be Still and Know: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-my-grace-is-sufficient-journal-teen-girls",
@@ -197,7 +201,8 @@
             "alt": "AWE Missions | My Grace Is Sufficient Journal (Adult Women) back cover"
           }
         ],
-        "optionsNote": "Teen girls Scripture journal. Front cover features My Grace Is Sufficient with 2 Corinthians 12:9; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen girls Scripture journal. Front cover features My Grace Is Sufficient with 2 Corinthians 12:9; back cover is plain. One size, 5.75″×8″.",
+        "description": "My Grace Is Sufficient: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-those-who-hope-in-the-lord-journal-teen-girls",
@@ -221,7 +226,8 @@
             "alt": "AWE Missions Those Who Hope in the Lord journal plain back cover"
           }
         ],
-        "optionsNote": "Teen girls Scripture journal. Front cover features Those Who Hope in the Lord with Isaiah 40:31; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen girls Scripture journal. Front cover features Those Who Hope in the Lord with Isaiah 40:31; back cover is plain. One size, 5.75″×8″.",
+        "description": "Those Who Hope in the Lord: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-i-have-called-you-by-name-journal-teen-girls",
@@ -245,7 +251,8 @@
             "alt": "AWE Missions I Have Called You by Name journal plain back cover"
           }
         ],
-        "optionsNote": "Teen girls Scripture journal. Front cover features I Have Called You by Name with Isaiah 43:1; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen girls Scripture journal. Front cover features I Have Called You by Name with Isaiah 43:1; back cover is plain. One size, 5.75″×8″.",
+        "description": "I Have Called You by Name: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-rooted-and-grounded-in-love-journal-teen-girls",
@@ -269,7 +276,8 @@
             "alt": "AWE Missions Rooted and Grounded in Love journal plain back cover"
           }
         ],
-        "optionsNote": "Teen girls Scripture journal. Front cover features Rooted and Grounded in Love with Ephesians 3:17; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen girls Scripture journal. Front cover features Rooted and Grounded in Love with Ephesians 3:17; back cover is plain. One size, 5.75″×8″.",
+        "description": "Rooted and Grounded in Love: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-created-for-good-works-journal-teen-boys",
@@ -293,7 +301,8 @@
             "alt": "AWE Missions Created for Good Works journal plain back cover"
           }
         ],
-        "optionsNote": "Teen boys Scripture journal. Front cover features Created for Good Works with Ephesians 2:10; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen boys Scripture journal. Front cover features Created for Good Works with Ephesians 2:10; back cover is plain. One size, 5.75″×8″.",
+        "description": "Created for Good Works: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-stand-firm-in-the-faith-journal-teen-boys",
@@ -317,7 +326,8 @@
             "alt": "AWE Missions Stand Firm in the Faith journal plain back cover"
           }
         ],
-        "optionsNote": "Teen boys Scripture journal. Front cover features Stand Firm in the Faith with 1 Corinthians 16:13; back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen boys Scripture journal. Front cover features Stand Firm in the Faith with 1 Corinthians 16:13; back cover is plain. One size, 5.75″×8″.",
+        "description": "Stand Firm in the Faith: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-be-strong-and-courageous-journal-teen-boys",
@@ -341,7 +351,8 @@
             "alt": "AWE Missions Be Strong and Courageous journal plain back cover"
           }
         ],
-        "optionsNote": "Teen boys Scripture journal. The front features Be Strong and Courageous with Joshua 1:9; the back cover is plain. One size, 5.75″×8″."
+        "optionsNote": "Teen boys Scripture journal. The front features Be Strong and Courageous with Joshua 1:9; the back cover is plain. One size, 5.75″×8″.",
+        "description": "Be Strong and Courageous: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-jesus-distressed-dad-hat",
@@ -370,7 +381,8 @@
             "alt": "AWE Missions JESUS Distressed Dad Hat — Printful back-view mockup"
           }
         ],
-        "optionsNote": "Black, one size. JESUS embroidery on front and right side; distressed finish."
+        "optionsNote": "Black, one size. JESUS embroidery on front and right side; distressed finish.",
+        "description": "AWE Missions JESUS Distressed Dad Hat adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "awe-missions-mountain-embroidered-cap",
@@ -400,7 +412,8 @@
             "alt": "AWE Missions Mountain Collection | Embroidered Cap — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "Black, one size. AWE mountain mark embroidered on front; no back design."
+        "optionsNote": "Black, one size. AWE mountain mark embroidered on front; no back design.",
+        "description": "AWE Missions Mountain Collection adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "premium-pique-polo",
@@ -429,7 +442,8 @@
             "alt": "AWE Missions Mountain Collection | Premium Pique Polo — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Sand; embroidered AWE mountain mark on left chest. Sizes S–2XL. Front embroidery only; no back design."
+        "optionsNote": "Sand; embroidered AWE mountain mark on left chest. Sizes S–2XL. Front embroidery only; no back design.",
+        "description": "AWE Missions Mountain Collection | Premium Pique Polo brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "insulated-tumbler-with-a-straw",
@@ -449,7 +463,8 @@
             "alt": "AWE Missions Mountain Collection insulated tumbler front mockup"
           }
         ],
-        "optionsNote": "Black, 20 oz; AWE mountain mark with lid and straw. Hand-wash only; not dishwasher or microwave safe."
+        "optionsNote": "Black, 20 oz; AWE mountain mark with lid and straw. Hand-wash only; not dishwasher or microwave safe.",
+        "description": "Insulated tumbler with a straw is a 20 oz stainless-steel tumbler with a lid and straw for your everyday routine."
       },
       {
         "id": "awe-missions-light-of-the-world-beach-towel",
@@ -474,7 +489,8 @@
             "alt": "AWE Missions – Light of the World Beach Towel — verified matching full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Lighthouse, waves, and golden rays artwork; the reverse is unprinted absorbent terry fabric."
+        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Lighthouse, waves, and golden rays artwork; the reverse is unprinted absorbent terry fabric.",
+        "description": "Light of the World brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-lion-of-judah-beach-towel",
@@ -499,7 +515,8 @@
             "alt": "AWE Missions – Lion of Judah Beach Towel — verified matching full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Geometric lion rising from ocean waves artwork; the reverse is unprinted absorbent terry fabric."
+        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Geometric lion rising from ocean waves artwork; the reverse is unprinted absorbent terry fabric.",
+        "description": "Lion of Judah brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-the-son-has-risen-beach-towel",
@@ -524,7 +541,8 @@
             "alt": "AWE Missions – The Son Has Risen Beach Towel — verified matching full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Vintage Golden Sun and Shoreline Cross artwork; the reverse is unprinted absorbent terry fabric."
+        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Vintage Golden Sun and Shoreline Cross artwork; the reverse is unprinted absorbent terry fabric.",
+        "description": "The Son Has Risen brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-anchored-in-christ-beach-towel",
@@ -549,7 +567,8 @@
             "alt": "AWE Missions – Anchored in Christ Beach Towel — verified matching full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Cross Anchor Amid Turquoise Waves artwork; the reverse is unprinted absorbent terry fabric."
+        "optionsNote": "White, 30″×60″ or 36″×72″. The front features the Cross Anchor Amid Turquoise Waves artwork; the reverse is unprinted absorbent terry fabric.",
+        "description": "Anchored in Christ brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-footprints-of-faith-beach-towel",
@@ -574,7 +593,8 @@
             "alt": "AWE Missions – Footprints of Faith Beach Towel — matching full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "Both 30″×60″ and 36″×72″ sizes use the approved turquoise waves, footprints and large AWE Missions logo. Printed on one side; reverse is absorbent terry fabric."
+        "optionsNote": "Both 30″×60″ and 36″×72″ sizes use the approved turquoise waves, footprints and large AWE Missions logo. Printed on one side; reverse is absorbent terry fabric.",
+        "description": "Footprints of Faith brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-jesus-cap",
@@ -588,12 +608,13 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/193418606ae49d3b6c184__825",
             "side": "Front",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/193514696ae48a07b73cc__825",
-            "alt": "Black cap front mockup with bold white JESUS embroidery"
+            "alt": "AWE Missions JESUS Cap — front view from the matching Printful product"
           }
         ],
-        "optionsNote": "Black, one size; white JESUS embroidery on front only. The concept sheet’s red underline and AWE bill logo are not included in this simplified production version."
+        "optionsNote": "Black, one size; white JESUS embroidery on front only. The concept sheet’s red underline and AWE bill logo are not included in this simplified production version.",
+        "description": "AWE Missions JESUS Cap adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "faith-makes-waves-beach-towel",
@@ -613,7 +634,8 @@
             "alt": "Faith Makes Waves Beach Towel — front view from the matching Printful product"
           }
         ],
-        "optionsNote": "White, 30″×60″ or 36″×72″. Printed on one side only; the reverse terry side is unprinted."
+        "optionsNote": "White, 30″×60″ or 36″×72″. Printed on one side only; the reverse terry side is unprinted.",
+        "description": "Faith Makes Waves brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "on-your-knees-sweatshirt",
@@ -637,7 +659,8 @@
             "alt": "On Your Knees Sweatshirt front mockup"
           }
         ],
-        "optionsNote": "Black and Military Green, sizes S–3XL. Front artwork only; no back print. Printful has not generated a product mockup image for this listing."
+        "optionsNote": "Black and Military Green, sizes S–3XL. Front artwork only; no back print. Printful has not generated a product mockup image for this listing.",
+        "description": "On Your Knees Sweatshirt brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "on-your-knees-long-sleeve-tee",
@@ -661,7 +684,8 @@
             "alt": "On Your Knees Long Sleeve Tee front — Printful mockup"
           }
         ],
-        "optionsNote": "Black and Military Green, sizes XS–2XL. Front artwork only; no back print."
+        "optionsNote": "Black and Military Green, sizes XS–2XL. Front artwork only; no back print.",
+        "description": "On Your Knees Long Sleeve Tee pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "on-your-knees-tee",
@@ -693,7 +717,8 @@
             "alt": "On Your Knees Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Black: XS–5XL. Military Green: XS–4XL. The front graphic includes the kneeling figure beneath a mountain cross; the custom inside label has the AWE Missions QR code and awemissions.org."
+        "optionsNote": "Black: XS–5XL. Military Green: XS–4XL. The front graphic includes the kneeling figure beneath a mountain cross; the custom inside label has the AWE Missions QR code and awemissions.org.",
+        "description": "On Your Knees Tee pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "pray-first-mountain-cross-charcoal-dad-hat",
@@ -723,7 +748,8 @@
           }
         ],
         "optionsNote": "Charcoal Grey, one size; adjustable cotton twill cap.",
-        "collection": "AWE Missions Mountain Collection"
+        "collection": "AWE Missions Mountain Collection",
+        "description": "Pray First adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "pray-first-mountain-cross-washed-black-cotton-long-sleeve",
@@ -754,7 +780,8 @@
           }
         ],
         "optionsNote": "Select size and review color availability on the Printful product page.",
-        "collection": "AWE Missions Mountain Collection"
+        "collection": "AWE Missions Mountain Collection",
+        "description": "Pray First | Mountain Cross | Washed Black Cotton Long Sleeve brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "on-assignment-awe-missions-embroidered-cap",
@@ -784,7 +811,8 @@
             "alt": "On Assignment | AWE Missions Embroidered Cap — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "Black, one size; adjustable cotton twill cap."
+        "optionsNote": "Black, one size; adjustable cotton twill cap.",
+        "description": "On Assignment adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "not-lost-led-awe-missions-hoodie",
@@ -814,7 +842,8 @@
             "alt": "Not Lost. Led. | AWE Missions Hoodie — approved mountain trail, cross and John 10:27 back design"
           }
         ],
-        "optionsNote": "Military Green, sizes S–3XL; consider ordering one size up."
+        "optionsNote": "Military Green, sizes S–3XL; consider ordering one size up.",
+        "description": "Not Lost. Led. | AWE Missions Hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "grace-for-the-miles-awe-missions-tumbler",
@@ -834,7 +863,8 @@
             "alt": "Grace for the Miles | AWE Missions Tumbler — actual Printful product photo"
           }
         ],
-        "optionsNote": "Black, 20 oz; lid and stainless-steel straw."
+        "optionsNote": "Black, 20 oz; lid and stainless-steel straw.",
+        "description": "Grace for the Miles is a 20 oz stainless-steel tumbler with a lid and straw for your everyday routine."
       },
       {
         "id": "mens-box-hoodie",
@@ -873,7 +903,8 @@
             "alt": "Men’s box hoodie — right side from the matching saved Printful design"
           }
         ],
-        "optionsNote": "Cotton Heritage M2635, White. Sizes S–3XL. Front and back photos show the actual saved Printful print size. Retail price varies by size ($40.30–$45.50)."
+        "optionsNote": "Cotton Heritage M2635, White. Sizes S–3XL. Front and back photos show the actual saved Printful print size. Retail price varies by size ($40.30–$45.50).",
+        "description": "Men’s box hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "vibe-shift-hoodie-100cotton",
@@ -912,7 +943,8 @@
             "alt": "Vibe Shift Hoodie — right side from the matching saved Printful design"
           }
         ],
-        "optionsNote": "Cotton Heritage M2635, Vintage Black. Sizes S–3XL ($40.30–$45.50). Matching front and back prints; back QR links to https://awemissions.org/."
+        "optionsNote": "Cotton Heritage M2635, Vintage Black. Sizes S–3XL ($40.30–$45.50). Matching front and back prints; back QR links to https://awemissions.org/.",
+        "description": "Vibe Shift Hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "unisex-oversized-hoodie-awemissions",
@@ -946,7 +978,8 @@
             "alt": "Unisex oversized hoodie - awemissions — side detail from the matching saved Printful design"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Unisex oversized hoodie - awemissions brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "not-today-satan-james-47-black-tee",
@@ -983,7 +1016,8 @@
             "alt": "Not Today Satan | James 4:7 | Black Tee — angled view of the matching enlarged front chest print"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Not Today Satan pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "powered-by-prayer-coffee-matthew-633-black-tee",
@@ -1005,17 +1039,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682486ae1fbe9d6955__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/d4639291-540a-442d-b0b8-5c2ccd142e1d.jpg",
-            "alt": "Powered by Prayer & Coffee | Matthew 6:33 | Black Tee front"
+            "alt": "Powered by Prayer & Coffee | Matthew 6:33 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682486ae1fbea0b03c__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/46169754-2dba-4f44-b0b6-f2c72b9fb2ae.jpg",
-            "alt": "Powered by Prayer & Coffee | Matthew 6:33 | Black Tee back"
+            "alt": "Powered by Prayer & Coffee | Matthew 6:33 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Powered by Prayer & Coffee pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "awe-missions-found-luke-15-black-vintage-cap",
@@ -1044,7 +1079,8 @@
             "alt": "AWE Missions — FOUND — Luke 15 Black Vintage Cap — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "FOUND — Luke 15 Black Vintage Cap adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "awe-missions-here-to-serve-navy-snapback-draft",
@@ -1078,7 +1114,8 @@
             "alt": "Navy Here to Serve snapback right side view"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "AWE Missions — Here to Serve — Navy Snapback brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "awe-missions-death-lost-jesus-lives-natural-black-cap-draft",
@@ -1107,7 +1144,8 @@
             "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Death Lost, Jesus Lives — Natural Black Cap adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "awe-faith-forgiven-charcoal-oversized-hoodie",
@@ -1141,7 +1179,8 @@
             "alt": "AWE Missions — FORGIVEN — Charcoal Oversized Hoodie — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "AWE Missions — FORGIVEN — Charcoal Oversized Hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "awe-missions-follow-jesus-spruce-dad-hat-draft",
@@ -1170,7 +1209,8 @@
             "alt": "AWE Missions — Follow Jesus | John 8:12 — Spruce Dad Hat — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Follow Jesus adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "awe-missions-loved-first-pink-vintage-cap-draft",
@@ -1199,7 +1239,8 @@
             "alt": "AWE Missions — Loved First — Pink Vintage Cap — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Loved First — Pink Vintage Cap adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "on-your-knees-its-hard-to-stumble-white-cap",
@@ -1228,7 +1269,8 @@
             "alt": "On Your Knees | It's Hard to Stumble White Cap — detail view from the matching Printful product"
           }
         ],
-        "optionsNote": "White cotton twill cap with adjustable buckle; one size. Review embroidery and available branding on the product page."
+        "optionsNote": "White cotton twill cap with adjustable buckle; one size. Review embroidery and available branding on the product page.",
+        "description": "On Your Knees adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "pray-first-black-hoodie-philippians-46",
@@ -1259,7 +1301,8 @@
             "alt": "Pray First | Black Hoodie | Philippians 4:6 — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Pray First | Black Hoodie | Philippians 4:6 brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "garment-dyed-heavyweight-long-sleeve-shirt",
@@ -1288,7 +1331,8 @@
             "alt": "Garment-dyed heavyweight long-sleeve shirt — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Gray garment shown in the current Printful product mockup. Review the product page for size and garment details."
+        "optionsNote": "Gray garment shown in the current Printful product mockup. Review the product page for size and garment details.",
+        "description": "Garment-dyed heavyweight long-sleeve shirt brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "the-storm-has-a-boss-mark-439-black-tee",
@@ -1310,17 +1354,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191681976ae3f2daea8f6__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/13c00354-93a2-4a1d-a333-092ad167c809.jpg",
-            "alt": "The Storm Has a Boss | Mark 4:39 | Black Tee front"
+            "alt": "The Storm Has a Boss | Mark 4:39 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191681976ae3f2db215c7__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/cb487f8f-19a5-4905-ab5e-91bb301c0995.jpg",
-            "alt": "The Storm Has a Boss | Mark 4:39 | Black Tee back"
+            "alt": "The Storm Has a Boss | Mark 4:39 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "The Storm Has a Boss pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "different-on-purpose-romans-122-black-tee",
@@ -1342,17 +1387,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191681116ae1fd2ff170d__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/155529fb-a409-4d4a-b48d-81706768464f.jpg",
-            "alt": "Different on Purpose | Romans 12:2 | Black Tee front"
+            "alt": "Different on Purpose | Romans 12:2 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191681116ae1fd301ce5f__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/8685ef57-9a03-4c11-9194-3312f1c78b85.jpg",
-            "alt": "Different on Purpose | Romans 12:2 | Black Tee back"
+            "alt": "Different on Purpose | Romans 12:2 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Different on Purpose pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "still-here-still-his-psalm-461-black-tee",
@@ -1374,17 +1420,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191681026ae1fdbc898b3__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/50e612eb-bb2a-48a1-af8a-cd6e69e05a2a.jpg",
-            "alt": "Still Here. Still His. | Psalm 46:1 | Black Tee front"
+            "alt": "Still Here. Still His. | Psalm 46:1 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191681026ae1fdbcb09ab__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/cc58609c-555e-407d-a9a1-832792c841b0.jpg",
-            "alt": "Still Here. Still His. | Psalm 46:1 | Black Tee back"
+            "alt": "Still Here. Still His. | Psalm 46:1 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Still Here. Still His. pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "noah-built-it-before-it-rained-hebrews-117-black-tee",
@@ -1406,17 +1453,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680886ae3f25f67bea__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/b4a99e8c-91eb-41c7-9705-b4a333917f04.jpg",
-            "alt": "Noah Built It Before It Rained | Hebrews 11:7 | Black Tee front"
+            "alt": "Noah Built It Before It Rained | Hebrews 11:7 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680886ae3f25f8f188__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/f88ad0ff-75d7-4b2e-9fd9-a8113f964b6a.jpg",
-            "alt": "Noah Built It Before It Rained | Hebrews 11:7 | Black Tee back"
+            "alt": "Noah Built It Before It Rained | Hebrews 11:7 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Noah Built It Before It Rained pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "empty-tomb-full-hope-matthew-285-6-black-tee",
@@ -1448,7 +1496,8 @@
             "alt": "Empty Tomb. Full Hope. | Matthew 28:5–6 | Black Tee back mockup"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Empty Tomb. Full Hope. pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "fishers-of-men-no-license-required-matthew-419-black-tee",
@@ -1470,17 +1519,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680706ae1ff625b675__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/15e1dc0d-7d28-4de3-bfea-8c97a675df20.jpg",
-            "alt": "Fishers of Men — No License Required | Matthew 4:19 | Black Tee front"
+            "alt": "Fishers of Men — No License Required | Matthew 4:19 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680706ae1ff627c7a8__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/6d420241-ebf4-4cf1-a41b-02222dfc398a.jpg",
-            "alt": "Fishers of Men — No License Required | Matthew 4:19 | Black Tee back"
+            "alt": "Fishers of Men — No License Required | Matthew 4:19 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Fishers of Men — No License Required pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "fear-left-the-chat-2-timothy-17-black-tee",
@@ -1502,17 +1552,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680616ae2003c0fb79__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/37d84093-2c14-4187-9917-34aadd335714.jpg",
-            "alt": "Fear Left the Chat | 2 Timothy 1:7 | Black Tee front"
+            "alt": "Fear Left the Chat | 2 Timothy 1:7 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680616ae2003c3183c__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/fec4e863-b92d-4af6-92fc-c72f22f70832.jpg",
-            "alt": "Fear Left the Chat | 2 Timothy 1:7 | Black Tee back"
+            "alt": "Fear Left the Chat | 2 Timothy 1:7 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Fear Left the Chat pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "prayer-is-my-pre-workout-ephesians-610-18-black-tee",
@@ -1534,17 +1585,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680526ae3f2d514107__825",
             "side": "Front",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/b2cf8e84-1aef-4c69-aeca-6b63b2e1fb2c.jpg",
-            "alt": "Prayer Is My Pre-Workout | Ephesians 6:10–18 | Black Tee front"
+            "alt": "Prayer Is My Pre-Workout | Ephesians 6:10–18 | Black Tee — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191680526ae3f2d53d46a__825",
             "side": "Back",
-            "src": "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=scale-down/cdn-ecommerce/store_01K7YG5W3659NVD3Y6HJ29XT3M/assets/656ab7a4-f639-4d0d-8408-a2ae03ee24b3.jpg",
-            "alt": "Prayer Is My Pre-Workout | Ephesians 6:10–18 | Black Tee back"
+            "alt": "Prayer Is My Pre-Workout | Ephesians 6:10–18 | Black Tee — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Select size and review color availability on the Printful product page."
+        "optionsNote": "Select size and review color availability on the Printful product page.",
+        "description": "Prayer Is My Pre-Workout pairs a faith-inspired message with an easy everyday tee. Explore the matching product photos and choose your size on Printful."
       },
       {
         "id": "awe-missions-mountain-collection-cotton-polo",
@@ -1573,7 +1625,8 @@
             "alt": "AWE Missions Mountain Collection | Cotton Polo — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "Sand, sizes S–2XL; short-sleeve cotton polo alternative."
+        "optionsNote": "Sand, sizes S–2XL; short-sleeve cotton polo alternative.",
+        "description": "AWE Missions Mountain Collection | Cotton Polo brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "awe-missions-go-make-disciples",
@@ -1594,7 +1647,8 @@
             "alt": "AWE Missions | Go. Make Disciples. sticker"
           }
         ],
-        "optionsNote": "Available in 3″×3″, 4″×4″, and 5.5″×5.5″; adhesive vinyl sticker."
+        "optionsNote": "Available in 3″×3″, 4″×4″, and 5.5″×5.5″; adhesive vinyl sticker.",
+        "description": "Carry the Great Commission with you. A faith-inspired adhesive vinyl sticker; clean the surface before applying."
       },
       {
         "id": "pray-first-mountain-cross-distressed-dad-hat",
@@ -1614,7 +1668,8 @@
           }
         ],
         "optionsNote": "One size; distressed cotton twill with an adjustable hook-and-loop closure.",
-        "collection": "AWE Missions Mountain Collection"
+        "collection": "AWE Missions Mountain Collection",
+        "description": "Pray First adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
       },
       {
         "id": "awe-missions-jesus-always-beach-towel",
@@ -1634,7 +1689,8 @@
             "alt": "AWE Missions | Jesus Always Beach Towel — updated Printful front mockup"
           }
         ],
-        "optionsNote": "Printed on one side; the reverse is absorbent terry fabric."
+        "optionsNote": "Printed on one side; the reverse is absorbent terry fabric.",
+        "description": "Jesus Always brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-rest-in-his-presence-beach-towel",
@@ -1659,7 +1715,8 @@
             "alt": "AWE Missions | Rest in His Presence Beach Towel — full-cover 36″×72″ Printful mockup"
           }
         ],
-        "optionsNote": "Artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design."
+        "optionsNote": "Artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design.",
+        "description": "Rest in His Presence brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
         "id": "awe-missions-be-strong-in-the-lord-journal-teen-boys",
@@ -1683,7 +1740,8 @@
             "alt": "AWE Missions | Be Strong in the Lord Journal (Adult Men) — plain back cover with Printful barcode"
           }
         ],
-        "optionsNote": "150 lined pages, matte laminated hardcover."
+        "optionsNote": "150 lined pages, matte laminated hardcover.",
+        "description": "Be Strong in the Lord: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-iron-sharpens-iron-journal-teen-boys",
@@ -1707,7 +1765,8 @@
             "alt": "AWE Missions | Iron Sharpens Iron Journal (Adult Men) — plain back cover with Printful barcode"
           }
         ],
-        "optionsNote": "150 lined pages, matte laminated hardcover."
+        "optionsNote": "150 lined pages, matte laminated hardcover.",
+        "description": "Iron Sharpens Iron: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-walk-by-faith-journal-teen-girls",
@@ -1731,7 +1790,8 @@
             "alt": "AWE Missions | Walk by Faith Journal (Adult Men) — plain back cover with Printful barcode"
           }
         ],
-        "optionsNote": "150 lined pages, matte laminated hardcover."
+        "optionsNote": "150 lined pages, matte laminated hardcover.",
+        "description": "Walk by Faith: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "awe-missions-under-his-wings-journal-teen-girls",
@@ -1755,7 +1815,8 @@
             "alt": "AWE Missions | Under His Wings Journal (Adult Women) — plain back cover with Printful barcode"
           }
         ],
-        "optionsNote": "150 lined pages, matte laminated hardcover."
+        "optionsNote": "150 lined pages, matte laminated hardcover.",
+        "description": "Under His Wings: a matte hardcover journal with 150 lined pages for prayers, Scripture reflections, and daily notes."
       },
       {
         "id": "pray-first-faith-over-fear-charcoal-long-sleeve-tee",
@@ -1776,17 +1837,18 @@
         ],
         "images": [
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/195440776aed2f3b5e83b__825",
             "side": "Front",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/195440846aebff71f1ce4__825",
-            "alt": "Pray First full-sleeve charcoal shirt — front with four larger floral sleeve repeats"
+            "alt": "Pray First | Full-Sleeve Faith & Grace Charcoal Shirt — front view from the matching Printful product"
           },
           {
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/195440776aed2f3b94e7c__825",
             "side": "Back",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/195440846aebff7214167__825",
-            "alt": "Pray First full-sleeve charcoal shirt — Good Days back and full-length Faith Over Fear and Grace Over Worry sleeves"
+            "alt": "Pray First | Full-Sleeve Faith & Grace Charcoal Shirt — back view from the matching Printful product"
           }
         ],
-        "optionsNote": "All-over-print long sleeve shirt in charcoal, 100% brushed polyester. Four larger Faith Over Fear repeats down the left sleeve and four Grace Over Worry repeats down the right, using 24-inch sleeve artwork. Original Pray First front and Good Days, Hard Days, God Is Still Good back. Sizes XS–4XL; XS–XL $47.50, 2XL $50.50, 3XL $53.50, 4XL $56.50."
+        "optionsNote": "All-over-print long sleeve shirt in charcoal, 100% brushed polyester. Four larger Faith Over Fear repeats down the left sleeve and four Grace Over Worry repeats down the right, using 24-inch sleeve artwork. Original Pray First front and Good Days, Hard Days, God Is Still Good back. Sizes XS–4XL; XS–XL $47.50, 2XL $50.50, 3XL $53.50, 4XL $56.50.",
+        "description": "Pray First | Full-Sleeve Faith & Grace Charcoal Shirt brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "forgiven-light-grey-oversized-hoodie",
@@ -1821,7 +1883,8 @@
           }
         ],
         "optionsNote": "Light Grey colorway with black FORGIVEN lettering across the sleeves and back, Psalm 32:1, and AWE Missions chest mark. All-over cotton-blend hoodie; sizes 2XS–6XL ($72.93–$85.93). Color is printed on the fabric panels.",
-        "collection": "FORGIVEN Collection"
+        "collection": "FORGIVEN Collection",
+        "description": "FORGIVEN | AWE Missions Light Grey Oversized Hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "forgiven-white-oversized-hoodie",
@@ -1856,7 +1919,8 @@
           }
         ],
         "optionsNote": "White colorway with black FORGIVEN lettering across the sleeves and back, Psalm 32:1, and AWE Missions chest mark. All-over cotton-blend hoodie; sizes 2XS–6XL ($72.93–$85.93). Color is printed on the fabric panels.",
-        "collection": "FORGIVEN Collection"
+        "collection": "FORGIVEN Collection",
+        "description": "FORGIVEN | AWE Missions White Oversized Hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "forgiven-charcoal-white-lettering-oversized-hoodie",
@@ -1891,7 +1955,8 @@
           }
         ],
         "optionsNote": "Original charcoal shade with white FORGIVEN lettering across the sleeves and back, Psalm 32:1, and matching white AWE Missions chest mark. All-over cotton-blend hoodie; sizes 2XS–6XL ($72.93–$85.93). Color is printed on the fabric panels.",
-        "collection": "FORGIVEN Collection"
+        "collection": "FORGIVEN Collection",
+        "description": "FORGIVEN | AWE Missions Charcoal Hoodie — White Lettering brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       }
     ]
   }

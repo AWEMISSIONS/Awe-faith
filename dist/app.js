@@ -49,21 +49,19 @@ function renderShop(c){
     const gallery=images.length?'<div class="quick-product-gallery'+(images.length>1?' quick-product-gallery--sides':'')+'">'+images.map((img,i)=>'<figure class="quick-product-view"><img src="'+escapeText(safeUrl(img.src))+'" alt="'+escapeText(img.alt||((img.side||('View '+(i+1)))+' product photograph'))+'" loading="'+(img.src.startsWith('./assets/merchandise/')?'eager':'lazy')+'" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="quick-product-image-fallback" hidden><span>Image temporarily unavailable</span></div><figcaption>'+escapeText(img.side||('View '+(i+1)))+'</figcaption></figure>').join('')+'</div>':'';
     const sizes=Array.isArray(item.sizes)&&item.sizes.length?item.sizes.join(', '):'See product page';
     const details=['Color: '+(item.color||'See product page'),'Sizes: '+sizes].map(escapeText).join(' · ');
-    return '<article class="quick-product-card">'+gallery+'<div class="quick-product-copy"><p class="quick-product-category">'+escapeText(categoryLabel)+'</p><h2>'+escapeText(item.title)+'</h2><p class="quick-product-price">'+escapeText(item.price||'')+'</p><p class="quick-product-options">'+details+'</p>'+(productUrl!=='#'?'<a class="button gold quick-product-buy" href="'+escapeText(productUrl)+'" target="_blank" rel="noopener" aria-label="Choose size and buy '+escapeText(item.title)+' on Printful">Choose size &amp; buy this item ↗</a>':'')+'<p class="quick-product-note">Product-specific link opens this item’s photos, options, and checkout.</p></div></article>';
+    return '<article class="quick-product-card">'+gallery+'<div class="quick-product-copy"><p class="quick-product-category">'+escapeText(categoryLabel)+'</p><h2>'+escapeText(item.title)+'</h2>'+(item.description?'<p class="quick-product-description">'+escapeText(item.description)+'</p>':'')+'<p class="quick-product-price">'+escapeText(item.price||'')+'</p><p class="quick-product-options">'+details+'</p>'+(productUrl!=='#'?'<a class="button gold quick-product-buy" href="'+escapeText(productUrl)+'" target="_blank" rel="noopener" aria-label="Choose size and buy '+escapeText(item.title)+' on Printful">Choose size &amp; buy this item ↗</a>':'')+'<p class="quick-product-note">Product-specific link opens this item’s photos, options, and checkout.</p></div></article>';
   };
   const updateResults=()=>{
     const query=(search?.value||'').trim().toLocaleLowerCase();
     const chosenCategory=shop.dataset.group||'';
     const chosenColor=color?.value||'';
     let items=quickProducts.filter(item=>{
-      const searchable=[item.title,item.category,item.collection,item.color].filter(Boolean).join(' ').toLocaleLowerCase();
+      const searchable=[item.title,item.description,item.category,item.collection,item.color].filter(Boolean).join(' ').toLocaleLowerCase();
       return (!query||searchable.includes(query))&&(!chosenCategory||groupOf(item)===chosenCategory)&&(!chosenColor||item.color===chosenColor);
     });
     if(sort?.value==='featured'){
-      // Promote a small set of campaign-ready products while preserving category order for the rest.
-      const featuredIds=['not-today-satan-james-47-black-tee','on-your-knees-tee','pray-first-black-hoodie-philippians-46'];
-      const featuredRank=item=>{const rank=featuredIds.indexOf(item.id);return rank<0?featuredIds.length:rank};
-      items.sort((a,b)=>featuredRank(a)-featuredRank(b) || groups.indexOf(groupOf(a))-groups.indexOf(groupOf(b)) || (a.title||'').localeCompare(b.title||''));
+      // Keep the requested product-type order: sweatshirts, long sleeves, tees, hats, towels, journals, then other items.
+      items.sort((a,b)=>groups.indexOf(groupOf(a))-groups.indexOf(groupOf(b)) || (a.title||'').localeCompare(b.title||''));
     }else if(sort?.value==='price-low'||sort?.value==='price-high'){
       items.sort((a,b)=>{
         const price=item=>Number.parseFloat(String(item.price||'').replace(/[^0-9.]/g,''))||0;
