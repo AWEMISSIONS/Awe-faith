@@ -1,7 +1,15 @@
 {
-  "version": "1.2.43",
+  "version": "1.2.44",
   "date": "2026-12-14",
   "items": [
+    {
+      "id": "awe-fellowship-early-access",
+      "date": "2026-12-14",
+      "category": "Community",
+      "title": "AWE Fellowship early-access community hub",
+      "description": "Create an adult profile, discover members who choose to be visible, send connection requests, and create or request to join Bible study and fellowship groups. Teen participation remains gated until guardian consent and supervised-group safeguards are ready.",
+      "url": "./fellowship/"
+    },
     {
       "id": "mens-and-womens-12-week-discipleship",
       "date": "2026-12-14",
