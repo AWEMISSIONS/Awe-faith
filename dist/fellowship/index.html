@@ -65,7 +65,7 @@ async function request(path,opts={},token=session?.access_token){
  if(!res.ok)throw new Error(data.msg||data.message||data.error_description||data.error||'Request failed ('+res.status+')');
  return data;
 }
-function saveSession(value){session=value;sessionStorage.setItem(STORE,JSON.stringify(value))}
+function saveSession(value){session={...value,expires_at:value.expires_at||(Math.floor(Date.now()/1000)+(value.expires_in||3600))};sessionStorage.setItem(STORE,JSON.stringify(session))}
 function clearSession(){session=null;user=null;profile=null;controls=null;sessionStorage.removeItem(STORE)}
 async function refreshSession(){
  if(!session?.refresh_token)return false;
