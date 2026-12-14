@@ -1,7 +1,15 @@
 {
-  "version": "1.2.42",
-  "date": "2026-10-29",
+  "version": "1.2.43",
+  "date": "2026-12-14",
   "items": [
+    {
+      "id": "mens-and-womens-12-week-discipleship",
+      "date": "2026-12-14",
+      "category": "Discipleship",
+      "title": "Two continuing 12-week discipleship journeys",
+      "description": "Iron & Grace and Rooted & Radiant now offer coordinated weekly themes, seven daily Scripture readings, practical reflections, personal prayer journaling, progress tracking, and a weekly group gathering guide.",
+      "url": "#devotionals"
+    },
     {
       "id": "homepage-navigation-refresh",
       "date": "2026-10-29",
