@@ -90,7 +90,7 @@ async function loadAccount(){
  $('profileSummary').textContent='Adult account · '+(profile.region_label||'Region not shared');
  $('displayName').value=profile.display_name;$('region').value=profile.region_label||'';$('bio').value=profile.bio||'';
  $('interests').value=(profile.interests||[]).join(', ');$('seeking').value=(profile.seeking||[]).join(', ');$('discoverable').checked=profile.discoverable;
- await Promise.all([loadPeople(),loadGroups(),loadRequests()]);
+ await loadGroups();await Promise.all([loadPeople(),loadRequests()]);
 }
 function switchTab(name){document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));['profile','people','groups','requests'].forEach(t=>show('tab-'+t,t===name));}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
