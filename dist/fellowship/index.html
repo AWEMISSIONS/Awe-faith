@@ -40,7 +40,7 @@
 <form id="groupForm"><div class="grid"><div class="field"><label for="groupName">Group name</label><input id="groupName" maxlength="80" required minlength="3"></div><div class="field"><label for="groupCategory">Focus</label><select id="groupCategory"><option value="bible_study">Bible study</option><option value="prayer">Prayer</option><option value="men">Men's fellowship</option><option value="women">Women's fellowship</option><option value="marriage">Marriage</option><option value="family">Family discipleship</option><option value="new_believers">New believers</option><option value="service">Serving together</option><option value="other">Other</option></select></div></div>
 <div class="field"><label for="groupDescription">Description</label><textarea id="groupDescription" minlength="10" maxlength="600" required placeholder="What will the group study or do? Who is it for?"></textarea></div>
 <div class="grid"><div class="field"><label for="groupFormat">Meeting format</label><select id="groupFormat"><option value="online">Online</option><option value="in_person">In person</option><option value="hybrid">Online and in person</option></select></div><div class="field"><label for="groupRegion">City or broad region</label><input id="groupRegion" maxlength="80" placeholder="Optional"></div><div class="field"><label for="groupSchedule">Meeting schedule</label><input id="groupSchedule" maxlength="120" placeholder="Example: Tuesdays at 7 PM"></div></div>
-<label class="small"><input id="groupRequestOnly" type="checkbox"> Keep the group off the public directory (invite-only).</label><p class="small">For safety, in-person groups should arrange first meetings in public places. Do not post private home addresses.</p><button type="submit">Create group</button></form>
+<p class="small">Groups are listed only to signed-in members in the appropriate audience. Membership requests must be approved by the group leader.</p><p class="small">For safety, in-person groups should arrange first meetings in public places. Do not post private home addresses.</p><button type="submit">Create group</button></form>
 </section>
 <section id="tab-requests" class="panel hidden"><h2>Connection & group requests</h2><div id="connectionRequests"></div><div class="rule"></div><h3>Group membership requests</h3><div id="membershipRequests"></div></section>
 </section>
@@ -83,7 +83,8 @@ async function rest(table,query,opts={}){return request('/rest/v1/'+table+(query
 async function loadAccount(){
  controls=(await rest('awe_fellowship_controls','select=user_id,audience_group,guardian_approved,group_leader_approved,suspended&user_id=eq.'+user.id))[0]||null;
  profile=(await rest('awe_fellowship_profiles','select=user_id,display_name,bio,region_label,audience_group,interests,seeking,discoverable&user_id=eq.'+user.id))[0]||null;
- if(!controls||!profile){show('appPanel',false);show('authPanel',true);status('authStatus','Your sign-in is confirmed, but your profile setup needs assistance. Contact contact@awemissions.org.','error');return}
+ if(!profile){show('authPanel',false);show('appPanel',true);$('profileForm').dataset.new='true';$('welcomeName').textContent='Set up your profile';$('profileSummary').textContent='Your profile is private until you choose to make it discoverable.';switchTab('profile');return}
+ if(!controls){show('authPanel',false);show('appPanel',true);$('profileForm').dataset.new='true';$('welcomeName').textContent='Complete your profile setup';$('profileSummary').textContent='Create your private account controls and profile.';switchTab('profile');return}
  show('authPanel',false);show('appPanel',true);
  $('welcomeName').textContent='Welcome, '+profile.display_name;
  $('profileSummary').textContent='Adult account · '+(profile.region_label||'Region not shared');
@@ -118,7 +119,7 @@ $('profileForm').addEventListener('submit',async e=>{
  e.preventDefault();try{
   const payload={user_id:user.id,display_name:$('displayName').value.trim(),bio:$('bio').value.trim(),region_label:$('region').value.trim(),audience_group:'adult',interests:$('interests').value.split(',').map(x=>x.trim()).filter(Boolean).slice(0,10),seeking:$('seeking').value.split(',').map(x=>x.trim()).filter(Boolean).slice(0,6),discoverable:$('discoverable').checked};
   if($('profileForm').dataset.new==='true'){
-   await rest('awe_fellowship_controls','',{method:'POST',body:JSON.stringify({user_id:user.id,audience_group:'adult'}),headers:{'Prefer':'return=minimal'}});
+   if(!controls) await rest('awe_fellowship_controls','',{method:'POST',body:JSON.stringify({user_id:user.id,audience_group:'adult'}),headers:{'Prefer':'return=minimal'}});
    await rest('awe_fellowship_profiles','',{method:'POST',body:JSON.stringify(payload),headers:{'Prefer':'return=minimal'}});
    delete $('profileForm').dataset.new;
   }else await rest('awe_fellowship_profiles','user_id=eq.'+user.id,{method:'PATCH',body:JSON.stringify({...payload,updated_at:new Date().toISOString()}),headers:{'Prefer':'return=minimal'}});
@@ -167,7 +168,7 @@ $('groupsList').addEventListener('click',async e=>{
 });
 $('groupForm').addEventListener('submit',async e=>{
  e.preventDefault();try{
- const group=await rest('awe_fellowship_groups','',{method:'POST',body:JSON.stringify({name:$('groupName').value.trim(),description:$('groupDescription').value.trim(),category:$('groupCategory').value,audience_group:'adult',visibility:$('groupRequestOnly').checked?'request':'public',meeting_format:$('groupFormat').value,region_label:$('groupRegion').value.trim(),schedule_label:$('groupSchedule').value.trim(),created_by:user.id}),headers:{'Prefer':'return=representation'}});
+ const group=await rest('awe_fellowship_groups','',{method:'POST',body:JSON.stringify({name:$('groupName').value.trim(),description:$('groupDescription').value.trim(),category:$('groupCategory').value,audience_group:'adult',visibility:'public',meeting_format:$('groupFormat').value,region_label:$('groupRegion').value.trim(),schedule_label:$('groupSchedule').value.trim(),created_by:user.id}),headers:{'Prefer':'return=representation'}});
  const g=Array.isArray(group)?group[0]:group;
  await rest('awe_fellowship_group_members','',{method:'POST',body:JSON.stringify({group_id:g.id,user_id:user.id,role:'leader',status:'active'}),headers:{'Prefer':'return=minimal'}});
  $('groupForm').reset();status('appStatus','Group created. You are its leader.','ok');await loadGroups();await loadRequests();
