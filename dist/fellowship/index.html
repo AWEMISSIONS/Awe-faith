@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b2d"><meta name="description" content="Find Christian fellowship, build Bible study groups, and grow together through AWE Missions.">
+<title>AWE Fellowship | AWE Missions</title>
+<style>
+:root{--navy:#071b2d;--blue:#17415d;--gold:#d8b96e;--ink:#172b3a;--muted:#647483;--line:#dce3e8;--paper:#f5f7f8;--white:#fff;--green:#1e6650}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:#165679}button,input,textarea,select{font:inherit}button,.btn{border:0;border-radius:9px;padding:11px 16px;background:var(--gold);color:#1c2730;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}button.secondary,.btn.secondary{background:#e8eef2;color:var(--navy);border:1px solid var(--line)}button.danger{background:#f8e8e8;color:#8c2828}button:disabled{opacity:.5;cursor:not-allowed}.top{background:var(--navy);color:white;padding:14px max(18px,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{color:white;text-decoration:none;font-weight:800;letter-spacing:.08em}.brand small{display:block;color:#d9c48e;font-size:10px;letter-spacing:.15em}.wrap{max-width:1120px;margin:auto;padding:24px 18px 60px}.hero{background:linear-gradient(120deg,#0a2338,#194b63);color:white;border-radius:16px;padding:28px;margin-bottom:22px}.eyebrow{color:#d9bb73;text-transform:uppercase;font-size:11px;letter-spacing:.14em;font-weight:800;margin:0 0 7px}.hero h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 12px}.hero p{max-width:720px;color:#e1e9ee;margin:0}.notice{padding:14px 16px;border:1px solid #e8d7a8;background:#fff9e9;border-radius:10px;margin:14px 0;color:#5d4a20}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tabs button{background:white;border:1px solid var(--line);color:var(--ink)}.tabs button.active{background:var(--navy);color:white}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0;box-shadow:0 5px 20px #142b3b08}.panel h2,.panel h3{margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:13px;font-weight:750;color:#334b5b}.field input,.field textarea,.field select{width:100%;padding:11px 12px;border:1px solid #cbd5dc;border-radius:8px;background:#fff;color:var(--ink)}.field textarea{min-height:90px;resize:vertical}.muted{color:var(--muted);font-size:14px}.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.card{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fff}.card h3{margin:0 0 6px}.tag{display:inline-block;border-radius:999px;padding:4px 9px;background:#edf3f6;color:#355164;font-size:11px;font-weight:800;margin:3px 4px 3px 0}.status{padding:9px 12px;border-radius:8px;background:#eef4f7;color:#355164;font-size:14px;margin:10px 0}.status.error{background:#faeaea;color:#8c2828}.status.ok{background:#e8f4ed;color:#215e43}.hidden{display:none!important}.foot{margin-top:28px;text-align:center;color:var(--muted);font-size:13px}.rule{height:1px;background:var(--line);margin:16px 0}.profile-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.small{font-size:12px;color:var(--muted)}@media(max-width:600px){.hero{padding:22px}.top{padding:12px 16px}.wrap{padding:16px 12px 44px}.panel{padding:16px}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">AWE MISSIONS<small>ACTION · WORSHIP · ENCOURAGE</small></a><a class="btn secondary" href="../">Back to AWE Faith</a></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">Faith grows in community</p><h1>AWE Fellowship</h1><p>Find Christian friends, join a Bible study, start a prayer group, and build meaningful relationships rooted in Jesus. Connect locally or online without publishing your exact location or personal contact details.</p></section>
+<div id="globalNotice" class="notice">Community features are in an early release. Profiles are visible only to signed-in members. Private messaging is not enabled; connection requests must be accepted first.</div>
+<section id="authPanel" class="panel">
+<h2>Sign in or create an account</h2><p class="muted">AWE Fellowship uses a separate account system shared across AWE Faith. You must verify your email before your profile becomes available.</p>
+<div class="grid">
+<form id="signupForm"><h3>Create account</h3><div class="field"><label for="newEmail">Email</label><input id="newEmail" type="email" autocomplete="email" required maxlength="254"></div><div class="field"><label for="newPassword">Password</label><input id="newPassword" type="password" autocomplete="new-password" minlength="10" required></div><label class="small"><input id="ageConfirm" type="checkbox" required> I am at least 18 years old and agree to the community guidelines.</label><p class="small">Teen accounts are not being opened in this early release. A separate guardian-consent and supervised-group process must be completed before minors can participate.</p><button type="submit">Create adult account</button></form>
+<form id="loginForm"><h3>Welcome back</h3><div class="field"><label for="loginEmail">Email</label><input id="loginEmail" type="email" autocomplete="email" required></div><div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" required></div><button type="submit">Sign in</button><p class="small">Use the email address you registered with.</p></form>
+</div><div id="authStatus" class="status hidden" role="status"></div>
+</section>
+<section id="appPanel" class="hidden">
+<div class="panel profile-head"><div><p class="eyebrow">Your fellowship account</p><h2 id="welcomeName">Welcome</h2><p id="profileSummary" class="muted"></p></div><button id="signOut" class="secondary">Sign out</button></div>
+<div class="tabs" role="tablist"><button class="active" data-tab="profile">My profile</button><button data-tab="people">Find believers</button><button data-tab="groups">Bible study groups</button><button data-tab="requests">Requests</button></div>
+<section id="tab-profile" class="panel">
+<h2>My profile</h2><p class="muted">Use a first name or preferred display name. Share a city or broad region only—never your home address, phone number, or daily routine.</p>
+<form id="profileForm">
+<div class="grid"><div class="field"><label for="displayName">Display name</label><input id="displayName" required maxlength="50"></div><div class="field"><label for="region">City or general region (optional)</label><input id="region" maxlength="80" placeholder="Example: East Tennessee"></div></div>
+<div class="field"><label for="bio">A short introduction</label><textarea id="bio" maxlength="280" placeholder="A little about your faith and what you enjoy..."></textarea></div>
+<div class="field"><label for="interests">Interests (comma-separated)</label><input id="interests" maxlength="220" placeholder="Bible study, hiking, worship, volunteering"></div>
+<div class="field"><label for="seeking">What are you looking for? (comma-separated)</label><input id="seeking" maxlength="180" placeholder="Christian friendship, prayer partner, Bible study"></div>
+<label class="small"><input id="discoverable" type="checkbox"> Allow other signed-in adult members to find my profile.</label>
+<div class="row" style="margin-top:14px"><button type="submit">Save profile</button><span id="profileSaved" class="small"></span></div></form>
+<div class="rule"></div><p class="small">Your email, exact location, and account details are not shown in the member directory. You can turn discovery off at any time.</p>
+</section>
+<section id="tab-people" class="panel hidden"><div class="profile-head"><div><h2>Find believers</h2><p class="muted">Discover adults who have chosen to make their profiles visible. You can send a connection request; private messaging is not yet available.</p></div><button id="refreshPeople" class="secondary">Refresh</button></div><div id="peopleList" class="grid"><p class="muted">Loading members...</p></div></section>
+<section id="tab-groups" class="panel hidden"><div class="profile-head"><div><h2>Bible study & fellowship groups</h2><p class="muted">Find a group online or in your region, or create one. Group leaders approve membership requests.</p></div><button id="refreshGroups" class="secondary">Refresh</button></div>
+<div id="groupsList" class="grid"><p class="muted">Loading groups...</p></div><div class="rule"></div><h3>Start a group</h3>
+<form id="groupForm"><div class="grid"><div class="field"><label for="groupName">Group name</label><input id="groupName" maxlength="80" required minlength="3"></div><div class="field"><label for="groupCategory">Focus</label><select id="groupCategory"><option value="bible_study">Bible study</option><option value="prayer">Prayer</option><option value="men">Men's fellowship</option><option value="women">Women's fellowship</option><option value="marriage">Marriage</option><option value="family">Family discipleship</option><option value="new_believers">New believers</option><option value="service">Serving together</option><option value="other">Other</option></select></div></div>
+<div class="field"><label for="groupDescription">Description</label><textarea id="groupDescription" minlength="10" maxlength="600" required placeholder="What will the group study or do? Who is it for?"></textarea></div>
+<div class="grid"><div class="field"><label for="groupFormat">Meeting format</label><select id="groupFormat"><option value="online">Online</option><option value="in_person">In person</option><option value="hybrid">Online and in person</option></select></div><div class="field"><label for="groupRegion">City or broad region</label><input id="groupRegion" maxlength="80" placeholder="Optional"></div><div class="field"><label for="groupSchedule">Meeting schedule</label><input id="groupSchedule" maxlength="120" placeholder="Example: Tuesdays at 7 PM"></div></div>
+<label class="small"><input id="groupRequestOnly" type="checkbox"> Keep the group off the public directory (invite-only).</label><p class="small">For safety, in-person groups should arrange first meetings in public places. Do not post private home addresses.</p><button type="submit">Create group</button></form>
+</section>
+<section id="tab-requests" class="panel hidden"><h2>Connection & group requests</h2><div id="connectionRequests"></div><div class="rule"></div><h3>Group membership requests</h3><div id="membershipRequests"></div></section>
+</section>
+<div id="appStatus" class="status hidden" role="status"></div>
+<p class="foot">AWE Fellowship · AWE Missions. Report concerns or request account assistance at <a href="mailto:contact@awemissions.org">contact@awemissions.org</a>.</p>
+</main>
+<script>
+(() => {
+'use strict';
+const URL='https://ueethdfucapmdwuananu.supabase.co';
+const KEY='sb_publishable_NZHPojsUixPo6xtbNsbHnw_iN6wxukq';
+const STORE='awe_fellowship_session_v1';
+let session=null,user=null,profile=null,controls=null,connections=[],groups=[];
+const $=id=>document.getElementById(id);
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const show=(id,on=true)=>$(id).classList.toggle('hidden',!on);
+const status=(id,msg,type='')=>{const el=$(id);el.textContent=msg;el.className='status'+(type?' '+type:'');el.classList.remove('hidden')};
+const headers=(token)=>({'apikey':KEY,'Authorization':'Bearer '+(token||KEY),'Content-Type':'application/json'});
+async function request(path,opts={},token=session?.access_token){
+ const res=await fetch(URL+path,{...opts,headers:{...headers(token),...(opts.headers||{})}});
+ const raw=await res.text();let data={};try{data=raw?JSON.parse(raw):{}}catch{data={message:raw}}
+ if(!res.ok)throw new Error(data.msg||data.message||data.error_description||data.error||'Request failed ('+res.status+')');
+ return data;
+}
+function saveSession(value){session=value;sessionStorage.setItem(STORE,JSON.stringify(value))}
+function clearSession(){session=null;user=null;profile=null;controls=null;sessionStorage.removeItem(STORE)}
+async function refreshSession(){
+ if(!session?.refresh_token)return false;
+ const value=await request('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:session.refresh_token})},KEY);
+ saveSession(value);return true;
+}
+async function ensureSession(){
+ const raw=sessionStorage.getItem(STORE);if(!raw)return false;
+ try{session=JSON.parse(raw);if(!session.access_token)return false;
+  if(session.expires_at&&session.expires_at<Date.now()/1000+90)await refreshSession();
+  user=await request('/auth/v1/user',{},session.access_token);return !!user.id;
+ }catch{clearSession();return false}
+}
+async function rest(table,query,opts={}){return request('/rest/v1/'+table+(query?'?'+query:''),opts)}
+async function loadAccount(){
+ controls=(await rest('awe_fellowship_controls','select=user_id,audience_group,guardian_approved,group_leader_approved,suspended&user_id=eq.'+user.id))[0]||null;
+ profile=(await rest('awe_fellowship_profiles','select=user_id,display_name,bio,region_label,audience_group,interests,seeking,discoverable&user_id=eq.'+user.id))[0]||null;
+ if(!controls||!profile){show('appPanel',false);show('authPanel',true);status('authStatus','Your sign-in is confirmed, but your profile setup needs assistance. Contact contact@awemissions.org.','error');return}
+ show('authPanel',false);show('appPanel',true);
+ $('welcomeName').textContent='Welcome, '+profile.display_name;
+ $('profileSummary').textContent='Adult account · '+(profile.region_label||'Region not shared');
+ $('displayName').value=profile.display_name;$('region').value=profile.region_label||'';$('bio').value=profile.bio||'';
+ $('interests').value=(profile.interests||[]).join(', ');$('seeking').value=(profile.seeking||[]).join(', ');$('discoverable').checked=profile.discoverable;
+ await Promise.all([loadPeople(),loadGroups(),loadRequests()]);
+}
+function switchTab(name){document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));['profile','people','groups','requests'].forEach(t=>show('tab-'+t,t===name));}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
+$('signupForm').addEventListener('submit',async e=>{
+ e.preventDefault();if(!$('ageConfirm').checked)return;
+ status('authStatus','Creating your account...');
+ try{
+  const email=$('newEmail').value.trim(),password=$('newPassword').value;
+  const value=await request('/auth/v1/signup?redirect_to='+encodeURIComponent(location.origin+'/fellowship/'),{method:'POST',body:JSON.stringify({email,password})},KEY);
+  if(value.access_token){saveSession(value);user=value.user||await request('/auth/v1/user',{},value.access_token);status('authStatus','Account created. Complete your profile below.','ok');await startProfileSetup();}
+  else status('authStatus','Account created. Check your email to confirm the address, then return here and sign in.','ok');
+ }catch(err){status('authStatus',err.message,'error')}
+});
+$('loginForm').addEventListener('submit',async e=>{
+ e.preventDefault();status('authStatus','Signing in...');
+ try{const value=await request('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('loginEmail').value.trim(),password:$('loginPassword').value})},KEY);saveSession(value);user=value.user||await request('/auth/v1/user',{},value.access_token);await loadAccount();}catch(err){status('authStatus',err.message,'error')}
+});
+async function startProfileSetup(){
+ if(!user?.id){status('authStatus','Account created. Confirm your email, then sign in.');return}
+ show('authPanel',false);show('appPanel',true);show('tab-profile',true);['people','groups','requests'].forEach(t=>show('tab-'+t,false));switchTab('profile');
+ $('welcomeName').textContent='Set up your profile';
+ $('profileSummary').textContent='Your profile is private until you choose to make it discoverable.';
+ $('profileForm').dataset.new='true';
+}
+$('profileForm').addEventListener('submit',async e=>{
+ e.preventDefault();try{
+  const payload={user_id:user.id,display_name:$('displayName').value.trim(),bio:$('bio').value.trim(),region_label:$('region').value.trim(),audience_group:'adult',interests:$('interests').value.split(',').map(x=>x.trim()).filter(Boolean).slice(0,10),seeking:$('seeking').value.split(',').map(x=>x.trim()).filter(Boolean).slice(0,6),discoverable:$('discoverable').checked};
+  if($('profileForm').dataset.new==='true'){
+   await rest('awe_fellowship_controls','',{method:'POST',body:JSON.stringify({user_id:user.id,audience_group:'adult'}),headers:{'Prefer':'return=minimal'}});
+   await rest('awe_fellowship_profiles','',{method:'POST',body:JSON.stringify(payload),headers:{'Prefer':'return=minimal'}});
+   delete $('profileForm').dataset.new;
+  }else await rest('awe_fellowship_profiles','user_id=eq.'+user.id,{method:'PATCH',body:JSON.stringify({...payload,updated_at:new Date().toISOString()}),headers:{'Prefer':'return=minimal'}});
+  await loadAccount();status('appStatus','Profile saved.','ok');
+ }catch(err){status('appStatus',err.message,'error')}
+});
+$('signOut').addEventListener('click',async()=>{try{await request('/auth/v1/logout',{method:'POST'},session.access_token)}catch{}clearSession();show('appPanel',false);show('authPanel',true);});
+function card(title,body,meta=''){return '<article class="card"><h3>'+esc(title)+'</h3>'+(meta?'<div class="small">'+esc(meta)+'</div>':'')+'<p>'+esc(body)+'</p></article>'}
+async function loadPeople(){
+ if(!profile)return;
+ const host=$('peopleList');host.innerHTML='<p class="muted">Loading...</p>';
+ try{
+  const rows=await rest('awe_fellowship_profiles','select=user_id,display_name,bio,region_label,interests,seeking&discoverable=eq.true&order=created_at.desc&limit=60');
+  connections=await rest('awe_fellowship_connections','select=id,requester_id,recipient_id,status&or=(requester_id.eq.'+user.id+',recipient_id.eq.'+user.id+')');
+  if(!rows.length){host.innerHTML='<p class="muted">No discoverable profiles yet. Check back as the community grows.</p>';return}
+  host.innerHTML=rows.filter(p=>p.user_id!==user.id).map(p=>{
+   const existing=connections.find(c=>(c.requester_id===p.user_id&&c.recipient_id===user.id)||(c.requester_id===user.id&&c.recipient_id===p.user_id));
+   const action=existing?'<span class="tag">'+esc(existing.status==='accepted'?'Connected':existing.status==='pending'?'Request pending':'Previously declined')+'</span>':'<button data-connect="'+p.user_id+'">Send connection request</button>';
+   return '<article class="card"><h3>'+esc(p.display_name)+'</h3><div class="small">'+esc(p.region_label||'Region not shared')+'</div><p>'+esc(p.bio||'No introduction yet.')+'</p><div>'+[...(p.interests||[]).map(x=>'<span class="tag">'+esc(x)+'</span>')].join('')+'</div><p class="small">Looking for: '+esc((p.seeking||[]).join(', ')||'Not specified')+'</p><div class="row">'+action+'<button class="secondary" data-report="'+p.user_id+'">Report</button><button class="danger" data-block="'+p.user_id+'">Block</button></div></article>';
+  }).join('');
+ }catch(err){host.innerHTML='<p class="muted">'+esc(err.message)+'</p>'}
+}
+$('peopleList').addEventListener('click',async e=>{
+ const c=e.target.closest('[data-connect]'),b=e.target.closest('[data-block]'),r=e.target.closest('[data-report]');
+ try{
+  if(c){await rest('awe_fellowship_connections','',{method:'POST',body:JSON.stringify({requester_id:user.id,recipient_id:c.dataset.connect}),headers:{'Prefer':'return=minimal'}});status('appStatus','Connection request sent.','ok');await loadPeople();await loadRequests()}
+  if(b&&confirm('Block this profile? They will no longer appear in your discovery results.')){await rest('awe_fellowship_blocks','',{method:'POST',body:JSON.stringify({blocker_id:user.id,blocked_id:b.dataset.block}),headers:{'Prefer':'return=minimal'}});status('appStatus','Profile blocked.','ok');await loadPeople()}
+  if(r){const reason=prompt('Briefly describe the concern (harassment, scam, inappropriate content, safety concern, spam, or other).');if(reason){await rest('awe_fellowship_reports','',{method:'POST',body:JSON.stringify({reporter_id:user.id,target_type:'profile',target_id:r.dataset.report,reason:['harassment','scam','inappropriate_content','safety_concern','spam'].includes(reason.toLowerCase())?reason.toLowerCase():'other',details:reason}),headers:{'Prefer':'return=minimal'}});status('appStatus','Report submitted for review.','ok')}}
+ }catch(err){status('appStatus',err.message,'error')}
+});
+async function loadGroups(){
+ const host=$('groupsList');host.innerHTML='<p class="muted">Loading...</p>';
+ try{groups=await rest('awe_fellowship_groups','select=id,name,description,category,audience_group,meeting_format,region_label,schedule_label,created_by&active=eq.true&order=created_at.desc&limit=60');
+ const memberships=await rest('awe_fellowship_group_members','select=id,group_id,user_id,role,status');
+ if(!groups.length){host.innerHTML='<p class="muted">No public groups have been created yet. You can start the first one.</p>';return}
+ host.innerHTML=groups.map(g=>{
+  const own=memberships.find(m=>m.group_id===g.id&&m.user_id===user.id);
+  const join=own?'<span class="tag">'+esc(own.status==='active'?'Member':own.status==='pending'?'Request pending':own.status)+'</span>':(g.created_by===user.id?'<span class="tag">Your group</span>':'<button data-join="'+g.id+'">Request to join</button>');
+  return '<article class="card"><h3>'+esc(g.name)+'</h3><div><span class="tag">'+esc(g.category.replaceAll('_',' '))+'</span><span class="tag">'+esc(g.meeting_format.replaceAll('_',' '))+'</span></div><p>'+esc(g.description)+'</p><p class="small">'+esc(g.region_label||'Online / region not specified')+' · '+esc(g.schedule_label||'Schedule to be arranged')+'</p>'+join+'</article>';
+ }).join('');
+ }catch(err){host.innerHTML='<p class="muted">'+esc(err.message)+'</p>'}
+}
+$('groupsList').addEventListener('click',async e=>{
+ const b=e.target.closest('[data-join]');if(!b)return;
+ try{await rest('awe_fellowship_group_members','',{method:'POST',body:JSON.stringify({group_id:b.dataset.join,user_id:user.id,role:'member',status:'pending'}),headers:{'Prefer':'return=minimal'}});status('appStatus','Membership request sent to the group leader.','ok');await loadGroups();await loadRequests()}catch(err){status('appStatus',err.message,'error')}
+});
+$('groupForm').addEventListener('submit',async e=>{
+ e.preventDefault();try{
+ const group=await rest('awe_fellowship_groups','',{method:'POST',body:JSON.stringify({name:$('groupName').value.trim(),description:$('groupDescription').value.trim(),category:$('groupCategory').value,audience_group:'adult',visibility:$('groupRequestOnly').checked?'request':'public',meeting_format:$('groupFormat').value,region_label:$('groupRegion').value.trim(),schedule_label:$('groupSchedule').value.trim(),created_by:user.id}),headers:{'Prefer':'return=representation'}});
+ const g=Array.isArray(group)?group[0]:group;
+ await rest('awe_fellowship_group_members','',{method:'POST',body:JSON.stringify({group_id:g.id,user_id:user.id,role:'leader',status:'active'}),headers:{'Prefer':'return=minimal'}});
+ $('groupForm').reset();status('appStatus','Group created. You are its leader.','ok');await loadGroups();await loadRequests();
+ }catch(err){status('appStatus',err.message,'error')}
+});
+async function loadRequests(){
+ const conn=$('connectionRequests'),mem=$('membershipRequests');conn.innerHTML='<p class="muted">Loading...</p>';mem.innerHTML='<p class="muted">Loading...</p>';
+ try{
+  const all=await rest('awe_fellowship_connections','select=id,requester_id,recipient_id,status,created_at&or=(requester_id.eq.'+user.id+',recipient_id.eq.'+user.id+')&order=created_at.desc');
+  const incoming=all.filter(x=>x.recipient_id===user.id&&x.status==='pending');
+  const outgoing=all.filter(x=>x.requester_id===user.id);
+  conn.innerHTML=(incoming.length?incoming.map(x=>'<div class="card"><p>Incoming connection request</p><div class="row"><button data-connection="'+x.id+'" data-status="accepted">Accept</button><button class="secondary" data-connection="'+x.id+'" data-status="declined">Decline</button></div></div>').join(''):'<p class="muted">No incoming connection requests.</p>')+(outgoing.length?'<p class="small">You have sent '+outgoing.length+' request(s).</p>':'');
+  const ms=await rest('awe_fellowship_group_members','select=id,group_id,user_id,role,status,created_at&order=created_at.desc');
+  const pending=ms.filter(x=>x.status==='pending'&&x.user_id!==user.id);
+  mem.innerHTML=pending.length?pending.map(x=>{const g=groups.find(y=>y.id===x.group_id);return '<div class="card"><p>Request to join <strong>'+esc(g?.name||'your group')+'</strong></p><div class="row"><button data-member="'+x.id+'" data-status="active">Approve</button><button class="secondary" data-member="'+x.id+'" data-status="declined">Decline</button></div></div>'}).join(''):'<p class="muted">No group requests awaiting your review.</p>';
+ }catch(err){conn.innerHTML='<p class="muted">'+esc(err.message)+'</p>';mem.innerHTML=''}
+}
+$('connectionRequests').addEventListener('click',async e=>{const b=e.target.closest('[data-connection]');if(!b)return;try{await rest('awe_fellowship_connections','id=eq.'+b.dataset.connection,{method:'PATCH',body:JSON.stringify({status:b.dataset.status,updated_at:new Date().toISOString()}),headers:{'Prefer':'return=minimal'}});await loadRequests();await loadPeople();status('appStatus','Connection request updated.','ok')}catch(err){status('appStatus',err.message,'error')}});
+$('membershipRequests').addEventListener('click',async e=>{const b=e.target.closest('[data-member]');if(!b)return;try{await rest('awe_fellowship_group_members','id=eq.'+b.dataset.member,{method:'PATCH',body:JSON.stringify({status:b.dataset.status}),headers:{'Prefer':'return=minimal'}});await loadRequests();status('appStatus','Membership request updated.','ok')}catch(err){status('appStatus',err.message,'error')}});
+$('refreshPeople').addEventListener('click',loadPeople);$('refreshGroups').addEventListener('click',async()=>{await loadGroups();await loadRequests()});
+(async()=>{if(await ensureSession()){await loadAccount()}})();
+})();
+</script>
+</body></html>
