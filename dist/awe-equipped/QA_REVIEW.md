@@ -18,6 +18,8 @@ This review covers the recently expanded financial lessons and the learning/prac
 
 ## Automated/source-level checks
 
+Final regression pass: **21 of 21 static checks passed** after the latest code and styling changes. The check set included app syntax, lesson/catalog integrity, quiz answer indexes, deep-dive structure, source URL format, safe HTML/link handling, progress state display/export, cache and PWA wiring, and responsive styling.
+
 - JavaScript parses successfully with the full app source.
 - Catalog structure remains 13 tracks and 39 lessons (3 lessons per track).
 - All 39 quiz answer indexes remain within their option arrays.
@@ -61,7 +63,7 @@ The connected browser was not available during this review. The following must b
 ## Review limitations
 
 - No live desktop or mobile browser interaction was performed in this session.
-- Resource destinations have not all been independently click-tested in a live browser.
+- Resource destinations have not all been independently click-tested in a live browser. A sample of the primary links was checked against current official source pages, including CFPB overdraft guidance, FTC IdentityTheft.gov, NCUA share insurance, FDIC account-opening guidance, and IRS tax resources. The IRS Free File link was updated to the current IRS destination.
 - The expanded content is educational and U.S.-focused; it is not personalized tax, legal, banking, or investment advice.
 - The content has not been independently certified by a licensed tax professional, banking compliance specialist, security professional, or theologian.
 - The six financial deep dives are an expanded learning release, not a complete financial education curriculum.
