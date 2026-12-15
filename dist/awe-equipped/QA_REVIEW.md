@@ -6,70 +6,93 @@ Application: https://awemissions.github.io/Awe-faith/awe-equipped/
 
 ## Scope
 
-This review covers the recently expanded financial lessons and the learning/practice/demonstration progress experience. It includes source-level inspection and static checks. It is not a substitute for a hands-on browser, device, accessibility, or independent subject-matter review.
+This review covers the 13-track, 39-lesson starter catalog; expanded financial guidance; the new cooking, nutrition, meal-planning, and food-safety material; progress tracking; and the installable PWA shell. It includes source-level inspection and static integration checks. It is not a substitute for hands-on browser/device testing or independent subject-matter review.
+
+## Latest curriculum work
+
+### Financial Intelligence & Stewardship
+The first three lessons include guided instruction and six deep dives covering account selection, deposit insurance, overdrafts, payment timing, fraud and identity-theft response, pay stubs, W-2/1099 distinctions, estimated taxes, filing, and tax scams. These sections are educational and U.S.-focused.
+
+### Cooking, Nutrition & Food Management
+The first three food lessons now include full mentor/learner guidance and nine deep dives:
+
+1. Meal planning, grocery budgeting, unit prices, label literacy, food access, and reducing waste.
+2. Basic cooking, kitchen/knife/heat safety, thermometer use, safe cooking temperatures, allergies, and cross-contact prevention.
+3. Food storage, leftovers, safe thawing, refrigerator organization, and power outages.
+
+Food-safety material is aligned to official FDA, USDA/FSIS, CDC, FoodSafety.gov, and other relevant primary resources. Key controls include:
+- Poultry: 165°F; ground meat: 160°F; whole cuts of beef, pork, lamb, and veal: 145°F with a 3-minute rest; fin fish: 145°F; egg dishes: 160°F; leftovers: 165°F.
+- Refrigerate perishables within two hours, or one hour above 90°F; keep refrigerators at 40°F or below and freezers at 0°F or below.
+- Refrigerated leftovers: generally 3–4 days; reheat to 165°F throughout.
+- Do not wash raw meat or poultry; prevent cross-contamination; do not rely on smell, appearance, or tasting to establish safety.
+- Food allergies are treated as a safety issue; learners are directed to read labels, prevent cross-contact, and follow the person's emergency plan.
+
+Food access and budget guidance explicitly avoids shaming learners or assuming equal access to transportation, refrigeration, equipment, money, or household control.
 
 ## Findings and fixes applied
 
-1. **Progress visibility:** The overall progress screen previously showed lesson completion only. It now reports learned, practiced, and demonstrated counts for all 39 lessons, with the same three counts shown for each learning track.
-2. **Safe mentorship:** The track challenge no longer implies that a learner should ask another person to verify a skill. Outside verification is optional; a private self-assessment is acceptable, and learners are explicitly told not to involve an unsafe person.
-3. **Completed quiz integrity:** Once a lesson is marked learned, its answer choices are locked. This prevents a later answer change from making the saved quiz answer inconsistent with the completed state.
-4. **Nested content readability:** The six new banking/fraud/tax deep dives are nested within the financial lesson panel. Additional desktop/mobile styling now gives those sections a distinct boundary and improves heading hierarchy and wrapping.
-5. **Cache invalidation:** Service-worker cache advanced to `awe-equipped-v4` so updated JavaScript and CSS can be refreshed for returning visitors.
+1. **Progress visibility:** The progress screen reports learned, practiced, and demonstrated counts for all 39 lessons, with the same three counts shown for each learning track.
+2. **Safe mentorship:** Outside verification is optional. A private self-assessment is acceptable, and learners are explicitly told not to involve an unsafe person.
+3. **Completed quiz integrity:** Once a lesson is marked learned, its answer choices are locked to prevent conflicting saved quiz/completion state.
+4. **Nested content readability:** Financial deep dives have distinct panels and responsive styling. Food guides and deep dives reuse the same escaped, structured lesson renderer.
+5. **Source handling:** Curriculum links use HTTPS and open with `rel="noopener noreferrer"`. The FDA food-allergy references were updated to the current FDA consumer guidance destination.
+6. **Cache invalidation:** Service-worker cache advanced to `awe-equipped-v6` and now precaches `food-content.js`.
 
 ## Automated/source-level checks
 
-Final regression pass: **21 of 21 static checks passed** after the latest code and styling changes. The check set included app syntax, lesson/catalog integrity, quiz answer indexes, deep-dive structure, source URL format, safe HTML/link handling, progress state display/export, cache and PWA wiring, and responsive styling.
+**Food curriculum integration: 21 of 21 static checks passed.**
 
-- JavaScript parses successfully with the full app source.
-- Catalog structure remains 13 tracks and 39 lessons (3 lessons per track).
-- All 39 quiz answer indexes remain within their option arrays.
-- All six deep dives remain present: three banking/fraud topics and three tax/employment topics.
-- Each deep dive has mentor guidance, learner guidance, practical steps, a scenario, a mastery task, and authoritative resource links.
-- Deep-dive resource links use HTTPS.
-- Dynamic lesson content is HTML-escaped before insertion.
-- External learning links use `rel="noopener noreferrer"`.
-- Progress remains browser-local; no account or cloud synchronization is claimed.
-- Downloadable progress summary includes learned, practiced, and demonstrated states.
-- Overall progress and per-track summaries now report all three states.
-- Completed quiz options are disabled.
-- The service worker uses cache version v4 and precaches the core app assets.
-- HTML references the manifest, stylesheet, and application script; the app registers its service worker.
-- Responsive CSS breakpoints remain present, with additional narrow-screen rules for nested lesson sections.
+The checks covered:
+- Food and main application JavaScript syntax.
+- Catalog integrity: 13 tracks, 39 lessons, and 3 food lessons.
+- Three complete food lesson guides and nine complete deep dives.
+- Required mentor, learner, steps, scenario, mastery, rationale, prayer, and source fields.
+- 32 food curriculum source URLs, all HTTPS.
+- Food curriculum script loads before the application script.
+- Food content is included in the service-worker precache.
+- Service-worker cache version is v6.
+- Food guides and deep dives are connected to the lesson renderer.
+- Food-specific reflection/prayer and quiz rationale are connected.
+- Core cooking-temperature guidance, leftover time/temperature rules, allergy/cross-contact guidance, and explicit rejection of taste-testing as a safety check.
+
+The earlier financial source-level regression also passed 21 of 21 checks. The catalog remains 13 tracks and 39 starter lessons; the food expansion enriches the existing three food lessons rather than adding duplicate lessons.
 
 ## Manual verification still required
 
-The connected browser was not available during this review. The following must be tested on the published site before calling the experience fully browser-verified:
+The connected browser was not available during this review. The following must be tested on the published site before calling the experience fully browser-verified.
 
 ### Desktop
 - Open the published app in a current desktop browser at approximately 1440 × 900.
-- Open Financial Intelligence & Stewardship and each of its three lessons.
-- Confirm all six deep dives render, headings are distinguishable, lists do not overflow, and external links open the intended official resources.
+- Open all three food lessons and confirm the mentor/learner sections, practical steps, scenarios, mastery tasks, prayers, and nine deep dives render in the correct lesson.
+- Confirm lists, headings, and external links are readable and do not overflow.
 - Complete a quiz correctly; confirm the lesson can then be marked learned.
-- Reopen the completed lesson; confirm answer choices remain locked.
-- Mark practice and demonstration; return to the track and progress page; confirm counts update.
-- Download the progress report and verify all three states appear for the relevant lesson.
+- Reopen a completed lesson; confirm answer choices remain locked.
+- Mark practice and demonstration; confirm counts update on the track and progress page.
+- Repeat the financial lesson smoke test, including its six deep dives.
 
 ### Mobile
-- Repeat at approximately 390 × 844 and at a narrower 360 px viewport.
-- Confirm nested lesson panels, buttons, links, quiz choices, and modal scrolling fit without horizontal scrolling.
-- Confirm the modal can be closed and the page can be navigated after closing.
-- Confirm the service worker refreshes the v4 assets after a reload.
+- Repeat at approximately 390 × 844 and 360 px wide.
+- Confirm nested panels, buttons, links, quiz choices, and modal scrolling fit without horizontal scrolling.
+- Confirm the modal closes and navigation works afterward.
+- Confirm the service worker refreshes v6 assets after reload.
 
 ### Persistence and privacy
-- Reload the page and confirm progress remains on the same browser/device.
-- Confirm progress does not appear on a different browser/device; this is expected because cloud sync is not implemented.
-- Confirm no learner is asked to provide bank account numbers, tax identifiers, passwords, one-time codes, or other sensitive credentials.
+- Reload and confirm progress remains on the same browser/device.
+- Confirm progress does not appear on another browser/device; this is expected because cloud sync is not implemented.
+- Confirm no learner is asked for bank account numbers, tax identifiers, passwords, one-time codes, or other sensitive credentials.
 
 ## Review limitations
 
 - No live desktop or mobile browser interaction was performed in this session.
-- Resource destinations have not all been independently click-tested in a live browser. A sample of the primary links was checked against current official source pages, including CFPB overdraft guidance, FTC IdentityTheft.gov, NCUA share insurance, FDIC account-opening guidance, and IRS tax resources. The IRS Free File link was updated to the current IRS destination.
-- The expanded content is educational and U.S.-focused; it is not personalized tax, legal, banking, or investment advice.
-- The content has not been independently certified by a licensed tax professional, banking compliance specialist, security professional, or theologian.
-- The six financial deep dives are an expanded learning release, not a complete financial education curriculum.
+- Static source-link checks confirm HTTPS formatting; they do not prove every link was clicked successfully in a browser.
+- Food guidance is educational and primarily U.S.-focused. It is not individualized medical or nutrition advice.
+- The curriculum has not been independently certified by a registered dietitian, food-safety inspector, licensed clinician, theologian, or other subject-matter reviewer.
+- The current 39 lessons remain starter material and have not passed the full editorial rubric in `CURRICULUM_STANDARDS.md`.
+- The mentor area remains a decision framework, not a connected AI mentor.
+- Progress remains local to the browser/device; accounts and cloud synchronization are not implemented.
 
 ## Release status
 
-**Source-level QA: PASS.**  
-**GitHub Pages deployment: pending verification for this QA update.**  
-**Hands-on browser QA: OPEN — required before declaring the full experience verified.**
+**Source-level QA for the food expansion: PASS (21/21).**  
+**Hands-on browser QA: OPEN — required before declaring the full experience verified.**  
+**GitHub Pages deployment: pending verification for the latest curriculum changes.**
