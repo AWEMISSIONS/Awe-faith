@@ -5,3 +5,7 @@ Current release: 13 learning tracks, 39 starter lessons, Scripture foundations, 
 Progress is saved only in the current browser/device; there are no accounts or cloud sync yet. The AI mentor is not connected; the mentor area currently offers a decision framework. Calculators are educational estimates, not individualized professional advice. Content requires ongoing subject-matter and biblical review.
 
 Published URL: https://awemissions.github.io/Awe-faith/awe-equipped/
+
+## Curriculum governance
+
+The lesson authoring and review requirements are documented in [CURRICULUM_STANDARDS.md](./CURRICULUM_STANDARDS.md). The current 39 lessons are starter material and have not yet passed the full editorial rubric or independent subject-matter review. Do not describe the current release as expert-reviewed or as a complete adult-life course.
