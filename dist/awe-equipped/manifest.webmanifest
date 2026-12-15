@@ -1,0 +1,9 @@
+{
+  "name": "AWE Equipped",
+  "short_name": "AWE Equipped",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#14382f",
+  "description": "Practical life skills, biblical wisdom, and real-world preparation."
+}
