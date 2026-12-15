@@ -9,3 +9,7 @@ Published URL: https://awemissions.github.io/Awe-faith/awe-equipped/
 ## Curriculum governance
 
 The lesson authoring and review requirements are documented in [CURRICULUM_STANDARDS.md](./CURRICULUM_STANDARDS.md). The current 39 lessons are starter material and have not yet passed the full editorial rubric or independent subject-matter review. Do not describe the current release as expert-reviewed or as a complete adult-life course.
+
+## Quality assurance
+
+The latest source-level QA findings and the outstanding desktop/mobile manual test plan are documented in [QA_REVIEW.md](./QA_REVIEW.md). Do not treat the app as fully browser-verified until those manual checks have been completed.
