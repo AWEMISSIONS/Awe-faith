@@ -2,6 +2,17 @@
   "updated": "2026-11-19",
   "studies": [
     {
+      "id": "awe-equipped",
+      "title": "AWE Equipped",
+      "tag": "Biblical life skills & mentorship",
+      "audience": "Teens, young adults & adults",
+      "description": "Build practical life skills, biblical wisdom, and independent-living confidence through 13 guided learning tracks, 39 starter lessons, hands-on challenges, and a 12-week pathway.",
+      "url": "https://awemissions.github.io/Awe-faith/awe-equipped/",
+      "kind": "study",
+      "badge": "Faith · Wisdom · Responsibility",
+      "action": "Build life skills"
+    },
+    {
       "id": "one-year-word",
       "title": "365 One Year in the Word",
       "tag": "Daily Bible study",
