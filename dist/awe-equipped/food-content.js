@@ -7,6 +7,7 @@ window.FOOD_GUIDES = [
  scenario:"You have a limited grocery budget, three evenings with little time, and ingredients left from last week. Rather than buying a completely new menu, identify two meals that reuse those ingredients and one low-cost backup meal. If the budget still does not cover adequate food, seek local food assistance; this is a resource issue, not a character failure.",
  mastery:"Create a five-day meal plan and grocery list within a stated budget. Show the pantry check, three unit-price comparisons, and one substitution if an item is unavailable.",
  rationale:"Planning from what you already have, comparing unit prices, and choosing meals that share ingredients can reduce waste and make a food budget more predictable. Nutrition needs and food access differ; no single menu fits everyone.",
+ prayer:"Ask for wisdom to steward food and money well, show gratitude, and remember people who lack reliable access to food.",
  sources:[["USDA MyPlate","https://www.myplate.gov/"],["USDA SNAP-Ed recipes and food resources","https://snaped.fns.usda.gov/"],["USDA Food Buying Guide","https://www.fns.usda.gov/tn/food-buying-guide-for-child-nutrition-programs"]]
 },
 {
@@ -16,6 +17,7 @@ window.FOOD_GUIDES = [
  scenario:"A recipe says chicken is done when the juices run clear. That is not a reliable safety test. Use a food thermometer and cook poultry to 165°F. If you do not have a thermometer, choose a recipe and cooking method that you can safely verify or obtain an inexpensive thermometer rather than guessing.",
  mastery:"Prepare a complete meal from a recipe. Explain how you separated raw and ready-to-eat food, avoided burns and cuts, and verified the safe internal temperature of each food that requires it.",
  rationale:"Cross-contamination can occur when raw animal foods or their juices touch ready-to-eat foods or shared utensils. A food thermometer is the reliable way to verify safe internal cooking temperatures; color and texture alone are not enough.",
+ prayer:"Give thanks for daily provision and ask for patience, care, and wisdom to prepare food safely for yourself and others.",
  sources:[["FDA Safe Food Handling","https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"],["FoodSafety.gov: Four Steps to Food Safety","https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"],["CDC: Preventing Food Poisoning","https://www.cdc.gov/food-safety/prevention/index.html"]]
 },
 {
@@ -25,6 +27,7 @@ window.FOOD_GUIDES = [
  scenario:"A cooked meal sat on the counter for three hours at ordinary room temperature. It may look and smell normal, but that does not establish safety. Perishable food left out longer than two hours should be discarded. If the room or outdoor temperature was above 90°F, the limit is one hour.",
  mastery:"Organize a refrigerator shelf, check appliance temperatures, label leftovers with dates, and create a plan for using or freezing food before the recommended storage window ends.",
  rationale:"Time and temperature control limits the growth of harmful microorganisms. Smell, appearance, and taste cannot reliably establish whether food is safe. When safe storage limits have been exceeded, discard it.",
+ prayer:"Ask for wisdom to care for what you have, avoid waste where possible, and help others without judgment.",
  sources:[["USDA FSIS: Leftovers and Food Safety","https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"],["FDA: Safe Food Handling","https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"],["FDA: Are You Storing Food Safely?","https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"]]
 }
 ];
