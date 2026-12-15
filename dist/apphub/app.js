@@ -1,4 +1,6 @@
 const apps=[
+ {name:'AWE Equipped',category:'Faith & Ministry',icon:'✦',description:'Build practical life skills, biblical wisdom, and independent-living confidence through guided lessons and real-world challenges.',url:'https://awemissions.github.io/Awe-faith/awe-equipped/',fresh:true},
+
  {name:'Nearby Dining',category:'Food & Local',icon:'🍽',description:'Find nearby restaurants by cuisine, distance, or destination.',url:'https://awemissions.github.io/Near-by-dinning/',fresh:true},
  {name:'Watchmen Archive',category:'Faith & Ministry',icon:'🕊',description:'Daily Scripture-focused news and watch reports from AWE Missions.',url:'https://awemissions.github.io/Awe-faith/watchmen/'},
  {name:'Hidden in My Heart',category:'Faith & Ministry',icon:'💛',description:'Practice Scripture memory with verse-building, missing-word, and reference-match rounds.',url:'https://awemissions.github.io/Awe-faith/hidden-in-my-heart/'},
