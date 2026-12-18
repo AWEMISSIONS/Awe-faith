@@ -1,6 +1,6 @@
 # AWE Equipped — Senior QA Review
 
-Review date: December 15, 2026  
+Review date: December 17, 2026  
 Target: `dist/awe-equipped/`  
 Application: https://awemissions.github.io/Awe-faith/awe-equipped/
 
@@ -29,6 +29,18 @@ Food-safety material is aligned to official FDA, USDA/FSIS, CDC, FoodSafety.gov,
 
 Food access and budget guidance explicitly avoids shaming learners or assuming equal access to transportation, refrigeration, equipment, money, or household control.
 
+### Home Management & Maintenance
+
+The existing three home lessons now include full mentor/learner guidance and nine deep dives:
+
+1. Cleaning routines, chemical labels, disinfectants, safe storage, and indoor moisture.
+2. Laundry care labels, washer/dryer settings, lint maintenance, and dryer-fire warning signs.
+3. Utility shutoffs, basic tool selection, repair boundaries, smoke/CO alarms, and fire escape planning.
+
+Safety boundaries are explicit: never mix household cleaners; follow product labels and ventilation requirements; stop using a dryer with unusual heat, burning odors, or airflow problems; do not work on energized wiring or attempt gas, structural, roof, or complex plumbing repairs without qualified help. Renters are directed to notify the landlord/property manager when appropriate. The content links to EPA, CDC, Poison Help, U.S. Fire Administration, CPSC, OSHA, FTC, and Department of Energy resources.
+
+The lesson renderer now displays topic-specific safety notices rather than showing a tax-specific disclaimer in unrelated tracks.
+
 ## Findings and fixes applied
 
 1. **Progress visibility:** The progress screen reports learned, practiced, and demonstrated counts for all 39 lessons, with the same three counts shown for each learning track.
@@ -56,6 +68,8 @@ The checks covered:
 - Core cooking-temperature guidance, leftover time/temperature rules, allergy/cross-contact guidance, and explicit rejection of taste-testing as a safety check.
 
 The earlier financial source-level regression also passed 21 of 21 checks. The catalog remains 13 tracks and 39 starter lessons; the food expansion enriches the existing three food lessons rather than adding duplicate lessons.
+
+**Home curriculum integration: 23 of 23 static checks passed.** Checks covered JavaScript syntax, 13-track/39-lesson catalog integrity, three complete home guides, nine complete deep dives, required lesson fields, 29 HTTPS resource URLs, script load order, service-worker precache and v7 cache invalidation, renderer/prayer/notice integration, and chemical, dryer, electrical, gas, smoke/CO, renter, and professional-repair safety boundaries.
 
 ## Manual verification still required
 
