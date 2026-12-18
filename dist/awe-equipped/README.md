@@ -6,6 +6,8 @@ The first three financial lessons include guided material and six deep dives on 
 
 The first three cooking, nutrition, and food-management lessons include guided material and nine deep dives on meal planning, grocery budgets, label literacy, kitchen safety, safe cooking temperatures, allergies and cross-contact, food storage, leftovers, safe thawing, and power outages. Food-safety guidance is linked to official FDA, USDA/FSIS, CDC, and FoodSafety.gov resources.
 
+The first three home-management lessons now include guided material and nine deep dives on cleaning routines, household chemical safety, indoor moisture, laundry care, dryer fire prevention, utility shutoffs, tool safety, repair boundaries, smoke and carbon monoxide alarms, and fire escape planning. Guidance is linked to official EPA, CDC, Poison Help, U.S. Fire Administration, CPSC, OSHA, FTC, and Department of Energy resources.
+
 Progress is saved only in the current browser/device; there are no accounts or cloud sync yet. The AI mentor is not connected; the mentor area currently offers a decision framework. Calculators are educational estimates, not individualized professional advice. Financial and food guidance is educational and U.S.-focused. Banking fees, tax rules, and food-safety recommendations can change; verify current official guidance before acting. Content has not been independently certified by licensed professionals or a theologian and requires ongoing subject-matter and biblical review.
 
 Published URL: https://awemissions.github.io/Awe-faith/awe-equipped/
@@ -16,4 +18,4 @@ The lesson authoring and review requirements are documented in [CURRICULUM_STAND
 
 ## Quality assurance
 
-The latest source-level QA findings and outstanding desktop/mobile manual test plan are documented in [QA_REVIEW.md](./QA_REVIEW.md). The food curriculum integration passed 21/21 static checks. Do not treat the app as fully browser-verified until the manual checks have been completed.
+The latest source-level QA findings and outstanding desktop/mobile manual test plan are documented in [QA_REVIEW.md](./QA_REVIEW.md). The food curriculum integration passed 21/21 static checks, and the home curriculum integration passed 23/23 static checks. Do not treat the app as fully browser-verified until the manual checks have been completed.
