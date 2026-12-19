@@ -18,7 +18,7 @@ The lesson authoring and review requirements are documented in [CURRICULUM_STAND
 
 ## Quality assurance
 
-The latest source-level QA findings and outstanding desktop/mobile manual test plan are documented in [QA_REVIEW.md](./QA_REVIEW.md). The food curriculum integration passed 21/21 static checks, and the home curriculum integration passed 23/23 static checks. Do not treat the app as fully browser-verified until the manual checks have been completed.
+The latest source-level QA findings and outstanding desktop/mobile manual test plan are documented in [QA_REVIEW.md](./QA_REVIEW.md). The financial expansion passed 21/21 static checks, the food curriculum passed 21/21, the home curriculum passed 23/23, and the vehicle curriculum passed 22/22 static checks. Do not treat the app as fully browser-verified until the manual checks have been completed.
 
 
 The vehicle ownership and transportation lessons now include guided instruction and nine deep dives on buying and financing, used-car inspections and recalls, tires, maintenance schedules, warning lights, insurance, title/registration, and roadside/collision response. Sources include NHTSA, FTC, CFPB, NAIC, USA.gov, and Ready.gov. Vehicle insurance and registration requirements vary by state; learners are directed to official agencies.
