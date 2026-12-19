@@ -48,7 +48,7 @@ The lesson renderer now displays topic-specific safety notices rather than showi
 3. **Completed quiz integrity:** Once a lesson is marked learned, its answer choices are locked to prevent conflicting saved quiz/completion state.
 4. **Nested content readability:** Financial deep dives have distinct panels and responsive styling. Food guides and deep dives reuse the same escaped, structured lesson renderer.
 5. **Source handling:** Curriculum links use HTTPS and open with `rel="noopener noreferrer"`. The FDA food-allergy references were updated to the current FDA consumer guidance destination.
-6. **Cache invalidation:** Service-worker cache advanced to `awe-equipped-v6` and now precaches `food-content.js`.
+6. **Cache invalidation:** Service-worker cache advanced to `awe-equipped-v8` and precaches `food-content.js`, `home-content.js`, and `vehicle-content.js`.
 
 ## Automated/source-level checks
 
@@ -88,7 +88,7 @@ The connected browser was not available during this review. The following must b
 - Repeat at approximately 390 × 844 and 360 px wide.
 - Confirm nested panels, buttons, links, quiz choices, and modal scrolling fit without horizontal scrolling.
 - Confirm the modal closes and navigation works afterward.
-- Confirm the service worker refreshes v6 assets after reload.
+- Confirm the service worker refreshes v8 assets after reload.
 
 ### Persistence and privacy
 - Reload and confirm progress remains on the same browser/device.
@@ -109,11 +109,13 @@ The connected browser was not available during this review. The following must b
 
 **Source-level QA for the food expansion: PASS (21/21).**  
 **Hands-on browser QA: OPEN — required before declaring the full experience verified.**  
-**GitHub Pages deployment: pending verification for the latest curriculum changes.**
+**GitHub Pages deployment: latest vehicle curriculum commit pending verification.**
 
 
 ### Vehicle Ownership & Transportation
 
 The vehicle track now includes three guided lessons and nine deep dives covering total ownership cost and financing, used-car due diligence, tires and maintenance, warning lights and repair boundaries, insurance, state-specific registration/title processes, roadside preparation, and collision response. The content links to NHTSA, FTC, CFPB, NAIC, USA.gov, and Ready.gov. It emphasizes independent inspections, written out-the-door prices, comparison of APR and total payments, monthly cold-tire checks using the vehicle placard, qualified repair boundaries, accurate insurance disclosures, and personal safety over roadside repairs.
 
-**Vehicle curriculum integration: static QA pending execution for this commit.** The service worker cache is v8 and precaches `vehicle-content.js`; the script loads before the main app. No live desktop/mobile browser test has been performed.
+**Vehicle curriculum integration: 22 of 22 static checks passed.** Checks covered JavaScript syntax, the retained 13-track/39-lesson catalog, three complete vehicle guides, nine deep dives, required lesson fields, 24 HTTPS source URLs, script order, service-worker precache and v8 cache invalidation, guide/deep-dive/prayer renderer integration, state-specific insurance and registration caveats, cold tire-pressure guidance, recalls and independent inspections, financing/add-on protections, repair boundaries, and collision/roadside safety. No live desktop/mobile browser test has been performed.
+
+**Vehicle curriculum source-level QA: PASS (22/22).**
