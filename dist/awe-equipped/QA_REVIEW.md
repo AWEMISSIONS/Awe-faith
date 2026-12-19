@@ -110,3 +110,10 @@ The connected browser was not available during this review. The following must b
 **Source-level QA for the food expansion: PASS (21/21).**  
 **Hands-on browser QA: OPEN — required before declaring the full experience verified.**  
 **GitHub Pages deployment: pending verification for the latest curriculum changes.**
+
+
+### Vehicle Ownership & Transportation
+
+The vehicle track now includes three guided lessons and nine deep dives covering total ownership cost and financing, used-car due diligence, tires and maintenance, warning lights and repair boundaries, insurance, state-specific registration/title processes, roadside preparation, and collision response. The content links to NHTSA, FTC, CFPB, NAIC, USA.gov, and Ready.gov. It emphasizes independent inspections, written out-the-door prices, comparison of APR and total payments, monthly cold-tire checks using the vehicle placard, qualified repair boundaries, accurate insurance disclosures, and personal safety over roadside repairs.
+
+**Vehicle curriculum integration: static QA pending execution for this commit.** The service worker cache is v8 and precaches `vehicle-content.js`; the script loads before the main app. No live desktop/mobile browser test has been performed.
