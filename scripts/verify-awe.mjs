@@ -135,7 +135,7 @@ assert.match(read('dist/styles.css'),/\#study\.library\{padding-top:30px;padding
 const whoStart=page.indexOf('<section id="whoBehindAwe"'),whoEnd=page.indexOf('</section>',whoStart),who=page.slice(whoStart,whoEnd);
 assert.match(who,/The Tolley family’s calling began in Tennessee/,'Include the family calling details');
 for(const name of ['Heath Tolley','Sommer Tolley','Bryce Tolley'])assert.ok(!who.includes(name),'Keep '+name+' temporarily hidden');
-assert.match(who,/alt="Alexandria Tolley"/,'Keep the remaining portrait');
+assert.doesNotMatch(who,/Alexandria Tolley|class="family-profile"/,'Keep all family portraits temporarily hidden');
 assert.doesNotMatch(who,/href="https:\/\/awemissions\.org/,'Keep the family introduction on AWE Missions');
 assert.match(who,/href="#home">Home<\/a>/,'Use a short Home return link');
 assert.match(read('dist/styles.css'),/\.family-grid\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/,'Lay out family portraits responsively');
