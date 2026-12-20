@@ -133,8 +133,9 @@ assert.match(page,/href="#games" aria-label="Go to Bible games"/);
 assert.match(read('dist/styles.css'),/\#study\.library\{padding-top:30px;padding-bottom:30px\}/,'Tighten the Learn & Play intro spacing');
 
 const whoStart=page.indexOf('<section id="whoBehindAwe"'),whoEnd=page.indexOf('</section>',whoStart),who=page.slice(whoStart,whoEnd);
-assert.match(who,/Heath, Sommer, Bryce, and Alexandria Tolley/,'Include the family calling details on the local A.W.E. page');
-for(const name of ['Heath Tolley','Sommer Tolley','Bryce Tolley','Alexandria Tolley'])assert.match(who,new RegExp('alt="'+name+'"'),'Include a portrait for '+name);
+assert.match(who,/The Tolley family’s calling began in Tennessee/,'Include the family calling details');
+for(const name of ['Heath Tolley','Sommer Tolley','Bryce Tolley'])assert.ok(!who.includes(name),'Keep '+name+' temporarily hidden');
+assert.match(who,/alt="Alexandria Tolley"/,'Keep the remaining portrait');
 assert.doesNotMatch(who,/href="https:\/\/awemissions\.org/,'Keep the family introduction on AWE Missions');
 assert.match(who,/href="#home">Home<\/a>/,'Use a short Home return link');
 assert.match(read('dist/styles.css'),/\.family-grid\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/,'Lay out family portraits responsively');
