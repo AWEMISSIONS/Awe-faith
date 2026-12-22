@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-22",
   "studies": [
     {
       "id": "awe-equipped",
@@ -95,9 +95,9 @@
     "products": [
       {
         "id": "awe-missions-oceans-of-grace-beach-towel",
-        "title": "AWE Missions | Oceans of Grace Beach Towel",
+        "title": "AWE Missions | Oceans of Grace Beach Towel — Full Cover",
         "price": "From $38.50",
-        "url": "https://awemissions.printful.me/product/awe-missions-oceans-of-grace-beach-towel",
+        "url": "https://awemissions.printful.me/product/awe-missions-oceans-of-grace-beach-towel-full-cover",
         "category": "Home & living",
         "color": "White",
         "sizes": [
@@ -106,17 +106,12 @@
         ],
         "images": [
           {
-            "side": "Front — 30″×60″",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/193764696ae78d43655cc__825",
-            "alt": "AWE Missions | Oceans of Grace Beach Towel — full-cover 30″×60″ Printful mockup"
-          },
-          {
-            "side": "Front — 36″×72″",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/193764706ae78d4399e71__825",
-            "alt": "AWE Missions | Oceans of Grace Beach Towel — full-cover 36″×72″ Printful mockup"
+            "side": "Printful mockup",
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/193916316b29d4357fe84__825",
+            "alt": "AWE Missions | Oceans of Grace Beach Towel — Full Cover — full-cover Printful mockup"
           }
         ],
-        "optionsNote": "Artwork printed on one side only; reverse is absorbent terry fabric. Both towel sizes use the matching full-cover design.",
+        "optionsNote": "Available in 30″×60″ and 36″×72″. See Printful for current options.",
         "description": "Oceans of Grace brings faith-inspired encouragement to the beach or pool. Printed on one side with absorbent terry fabric on the reverse."
       },
       {
@@ -690,9 +685,9 @@
         ],
         "images": [
           {
-            "side": "Front",
-            "src": "https://cdn.printful.me/t/quick-stores/products/18956063-356-6ae3dbee926cd",
-            "alt": "On Your Knees Long Sleeve Tee front — Printful mockup"
+            "side": "Printful mockup",
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/193412696ae3f1c321b06__825",
+            "alt": "On Your Knees Long Sleeve Tee — Printful mockup"
           }
         ],
         "optionsNote": "Black and Military Green, sizes XS–2XL. Front artwork only; no back print.",
@@ -824,37 +819,6 @@
         ],
         "optionsNote": "Black, one size; adjustable cotton twill cap.",
         "description": "On Assignment adds a faith-inspired detail to your everyday headwear. View the matching photos and fit details before ordering."
-      },
-      {
-        "id": "not-lost-led-awe-missions-hoodie",
-        "title": "Not Lost. Led. | AWE Missions Hoodie",
-        "price": "$59.00",
-        "url": "https://awemissions.printful.me/product/not-lost-led-awe-missions-hoodie",
-        "category": "Hoodies & Sweatshirts",
-        "collection": "AWE Missions Mountain Collection",
-        "color": "Military Green",
-        "sizes": [
-          "S",
-          "M",
-          "L",
-          "XL",
-          "2XL",
-          "3XL"
-        ],
-        "images": [
-          {
-            "side": "Front",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191721776ae7e23a115d3__825",
-            "alt": "Not Lost. Led. | AWE Missions Hoodie — current Printful front mockup"
-          },
-          {
-            "side": "Back",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191721776ae7e23a41808__825",
-            "alt": "Not Lost. Led. | AWE Missions Hoodie — approved mountain trail, cross and John 10:27 back design"
-          }
-        ],
-        "optionsNote": "Military Green, sizes S–3XL; consider ordering one size up.",
-        "description": "Not Lost. Led. | AWE Missions Hoodie brings faith-inspired encouragement to an everyday layer. Check the product page for fabric, fit, and care details."
       },
       {
         "id": "grace-for-the-miles-awe-missions-tumbler",
@@ -1140,19 +1104,24 @@
         ],
         "images": [
           {
-            "side": "Front",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456addfcef19939__825",
-            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — front view from the matching Printful product"
+            "side": "View 1",
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456aff949e9f6f0__825",
+            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — Printful view 1"
           },
           {
-            "side": "Back",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456addfcef427d4__825",
-            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — back view from the matching Printful product"
+            "side": "View 2",
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456aff949f093bb__825",
+            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — Printful view 2"
           },
           {
-            "side": "Detail",
-            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456addfcef7e806__825",
-            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — detail view from the matching Printful product"
+            "side": "View 3",
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456aff949ec4de2__825",
+            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — Printful view 3"
+          },
+          {
+            "side": "View 4",
+            "src": "https://cdn.printful.me/t/quick-stores/variants/w339/191682456aff949edd280__825",
+            "alt": "AWE Missions — Death Lost, Jesus Lives — Natural Black Cap — Printful view 4"
           }
         ],
         "optionsNote": "Select size and review color availability on the Printful product page.",
