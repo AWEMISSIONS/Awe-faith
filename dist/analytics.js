@@ -6,7 +6,7 @@
   const idKey = "awe.analytics." + appId + ".device";
   const optOutKey = "awe.analytics." + appId + ".off";
   const sessionKey = "awe.analytics." + appId + ".open";
-  const appIds = new Set(["awe-faith", "365-one-year-in-word", "bible-journey", "church-challenge", "kingdom-builders", "hidden-in-my-heart", "bible-verse-sprint"]);
+  const appIds = new Set(["awe-faith", "365-one-year-in-word", "bible-journey", "church-challenge", "kingdom-builders", "hidden-in-my-heart", "bible-verse-sprint", "apphub", "asl-sign-coach", "awe-equipped", "daber-hebrew-coach", "fellowship", "first-30-days", "iron-and-grace", "my-faith-journey", "one-year-in-the-word", "rooted-and-radiant", "teen-iron-and-grace", "teen-rooted-and-radiant", "watchmen"]);
   if (!appIds.has(appId)) return;
 
   const optedOut = () => {
