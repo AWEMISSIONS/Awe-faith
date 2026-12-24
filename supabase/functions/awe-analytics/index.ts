@@ -11,7 +11,9 @@ const allowedOrigins = new Set([
 ]);
 const allowedApps = new Set([
   "revealed", "awe-faith", "365-one-year-in-word", "bible-journey",
-  "church-challenge", "kingdom-builders", "hidden-in-my-heart", "bible-verse-sprint",
+  "church-challenge", "kingdom-builders", "hidden-in-my-heart", "bible-verse-sprint", "apphub", "asl-sign-coach", "awe-equipped", "daber-hebrew-coach",
+  "fellowship", "first-30-days", "iron-and-grace", "my-faith-journey", "one-year-in-the-word",
+  "rooted-and-radiant", "teen-iron-and-grace", "teen-rooted-and-radiant", "watchmen",
 ]);
 const allowedEvents = new Set(["app_open", "resource_open", "game_start", "game_complete", "quiz_start", "question_answer", "quiz_complete", "quiz_replay"]);
 
