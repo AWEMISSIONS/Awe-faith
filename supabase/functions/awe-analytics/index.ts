@@ -51,12 +51,14 @@ Deno.serve(async (req: Request) => {
     : Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
   if (!url || !serviceKey) return reply(503, "Analytics unavailable", origin);
 
-  const headers = {
+  // Supabase's new sb_secret_* keys are not JWTs: send them only
+  // through apikey. Legacy service_role JWTs still support Authorization.
+  const headers: Record<string, string> = {
     "apikey": serviceKey,
-    "Authorization": `Bearer ${serviceKey}`,
     "Content-Type": "application/json",
     "Content-Profile": "public",
   };
+  if (!secretKeysValue) headers["Authorization"] = `Bearer ${serviceKey}`;
 
   if (body.action === "erase") {
     const result = await fetch(`${url}/rest/v1/rpc/erase_awe_analytics_device`, {
